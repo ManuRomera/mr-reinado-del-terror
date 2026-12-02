@@ -8,7 +8,7 @@
   <img alt="CoC7 8.16" src="https://img.shields.io/badge/CoC7-8.16-2E5D3A?style=for-the-badge">
   <img alt="MR- Dirección" src="https://img.shields.io/badge/MR--%20Direcci%C3%B3n-integrado-8C1C24?style=for-the-badge">
   <img alt="Castellano" src="https://img.shields.io/badge/idioma-ES-C8102E?style=for-the-badge">
-  <img alt="Uso privado" src="https://img.shields.io/badge/uso-privado-444444?style=for-the-badge">
+  <a href="https://github.com/ManuRomera/mr-reinado-del-terror/releases"><img alt="Descargas" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/descargas/mr-reinado-del-terror.svg"></a>
 </p>
 
 # MR- El Reinado del Terror
@@ -18,7 +18,7 @@ en plena época del Terror, un doctor obsesionado está a punto de sepultar la c
 aventura de **Mark Morrison** (Chaosium; en español, Edge 2021) para **La llamada de Cthulhu 7.ª edición**, completamente integrada con el
 sistema **CoC7** y con **MR- Dirección**.
 
-> **Uso privado.** El texto del libro va dentro de los diarios: el módulo es para quien tiene el libro y no se publica.
+> **Necesitas el libro.** El texto del libro va dentro de los diarios: el módulo es una herramienta para quien ya tiene *El Reinado del Terror*.
 
 ## Qué trae
 
@@ -62,9 +62,14 @@ relojes (**El Coro de Calaveras** hasta el Festival del Ser Supremo, **Bajo sosp
 ## Instalación
 
 1. Sistema **Call of Cthulhu 7th Edition** (8.x) y, recomendado, **MR- Dirección**.
-2. Descarga `mr-reinado-del-terror.zip` de la [última release](https://github.com/ManuRomera/mr-reinado-del-terror/releases/latest)
-   y descomprímelo en `Data/modules/mr-reinado-del-terror` (el repositorio es privado: la URL del manifiesto solo funciona con sesión
-   en GitHub, así que Foundry no puede instalarlo por URL). Actívalo en el mundo.
+2. En Foundry, **Complementos → Instalar módulo**, y pega esta URL de manifiesto en el campo de abajo:
+
+   ```
+   https://github.com/ManuRomera/mr-reinado-del-terror/releases/latest/download/module.json
+   ```
+
+   Actívalo en el mundo. (También puedes descargar `mr-reinado-del-terror.zip` de la
+   [última release](https://github.com/ManuRomera/mr-reinado-del-terror/releases/latest) y descomprimirlo en `Data/modules`.)
 3. En un mundo vacío la aventura se importa sola; si no, el módulo pregunta. Empieza por el diario **00 · Cómo usar este módulo**.
 
 ## Reconstruir

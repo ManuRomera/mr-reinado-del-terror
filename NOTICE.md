@@ -5,7 +5,7 @@
 *El Reinado del Terror* © Chaosium Inc. Autor: Mark Morrison, con textos adicionales de Penelope Love, James Coquillat y Darren Watson.
 Edición en español: Edge Studio, 2021. Call of Cthulhu y el logo de Chaosium son marcas registradas de Chaosium Inc.
 
-El texto del libro, sus ayudas de juego y sus planos se incluyen solo para uso privado de quien posee el libro. Este módulo no se distribuye.
+El texto del libro, sus ayudas de juego y sus planos se incluyen como herramienta para quien posee el libro.
 
 ## Adaptación
 
