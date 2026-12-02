@@ -1,0 +1,5 @@
+node_modules/
+packs/
+dist/
+art_src/
+.DS_Store

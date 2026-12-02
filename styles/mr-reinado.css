@@ -1,0 +1,62 @@
+/* MR- El Reinado del Terror
+   1) Diarios: el sistema CoC7 ya da el estilo de aventura (css-adventure-entry); aquí solo los detalles propios.
+   2) Piel «París, 1789» para fichas, tarjetas de tirada y diálogos de CoC7 (ajuste de cliente «piel»), clara u oscura según el tema. */
+
+:root {
+  --mrt-papel: #f1e9d8;
+  --mrt-papel-2: #e6d9bd;
+  --mrt-tinta: #22181a;
+  --mrt-ocre: #a3222b;
+  --mrt-ocre-2: #7d1820;
+  --mrt-rojo: #8c1c24;
+  --mrt-azul: #24375e;
+  --mrt-linea: rgba(60, 25, 25, .28);
+}
+.theme-dark, body.theme-dark {
+  --mrt-papel: #1c1415;
+  --mrt-papel-2: #281b1c;
+  --mrt-tinta: #ecdfca;
+  --mrt-ocre: #d4515a;
+  --mrt-ocre-2: #e07a80;
+  --mrt-rojo: #e0656c;
+  --mrt-azul: #8aa2d6;
+  --mrt-linea: rgba(212, 81, 90, .28);
+}
+
+/* ---------- diarios ---------- */
+.journal-entry-page p.mrt-lugar { font-weight: bold; border-left: 3px solid var(--mrt-ocre); padding-left: .5em; }
+.journal-entry-page p.mrt-lema { font-style: italic; color: var(--mrt-ocre-2); font-size: 1.05em; }
+.journal-entry-page p.mrt-stat { font-family: "Courier New", monospace; font-size: .92em; background: rgba(163, 34, 43, .07); padding: .4em .6em; border-radius: 3px; }
+.journal-entry-page.image figure img, .journal-entry-page.image img { box-shadow: 0 6px 24px rgba(0, 0, 0, .45); }
+
+/* ---------- piel de CoC7 ---------- */
+body.mrt-piel-on .mrt-piel.coc7.sheet .window-content,
+body.mrt-piel-on .mrt-piel.coc7.sheetV2 .window-content,
+body.mrt-piel-on .mrt-piel.coc7.dialog .window-content {
+  background: linear-gradient(180deg, var(--mrt-papel), var(--mrt-papel-2));
+  color: var(--mrt-tinta);
+}
+body.mrt-piel-on .mrt-piel.coc7 .window-header {
+  background: linear-gradient(90deg, #1b2440 0%, #1b2440 33%, #2a1a1a 50%, #5a1219 100%);
+  color: #f4ead6;
+  border-bottom: 2px solid var(--mrt-ocre);
+}
+body.mrt-piel-on .mrt-piel.coc7 .window-header .window-title { letter-spacing: .04em; }
+body.mrt-piel-on .mrt-piel.coc7 .sheet-tabs a.active,
+body.mrt-piel-on .mrt-piel.coc7 nav.tabs a.active,
+body.mrt-piel-on .mrt-piel.coc7 nav.sheet-tabs .item.active { color: var(--mrt-rojo); text-shadow: none; border-bottom: 2px solid var(--mrt-ocre); }
+body.mrt-piel-on .mrt-piel.coc7 h1, body.mrt-piel-on .mrt-piel.coc7 h2, body.mrt-piel-on .mrt-piel.coc7 h3 { color: var(--mrt-tinta); border-color: var(--mrt-linea); }
+body.mrt-piel-on .mrt-piel.coc7 button:not(.header-control):hover { border-color: var(--mrt-ocre); box-shadow: 0 0 6px rgba(163, 34, 43, .5); }
+
+/* tarjetas del chat */
+body.mrt-piel-on .chat-message.mrt-piel {
+  background: linear-gradient(180deg, var(--mrt-papel), var(--mrt-papel-2));
+  border: 1px solid var(--mrt-linea);
+  border-left: 4px solid var(--mrt-ocre);
+  color: var(--mrt-tinta);
+}
+body.mrt-piel-on .chat-message.mrt-piel .message-header { border-bottom: 1px dashed var(--mrt-linea); }
+body.mrt-piel-on .chat-message.mrt-piel .dice-total { border-color: var(--mrt-ocre); }
+
+/* enlaces de tirada de CoC7 dentro de los diarios del módulo */
+.journal-entry-page a.coc7-link { border-color: var(--mrt-ocre); }

@@ -1,0 +1,355 @@
+{
+ "musica": [
+  {
+   "clave": "tema-reinado",
+   "titulo": "Sinfonía n.º 40 en sol menor, K. 550: I. Molto allegro",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_1._Molto_allegro.ogg",
+     "licencia": "EEF OAL-1",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "paris-1789",
+   "titulo": "Cuarteto de cuerda n.º 15 en re menor, K. 421: I. Allegro moderato",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_I._Allegro_moderato_(Musopen_String_Quartet).flac",
+     "licencia": "Public domain",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "versalles",
+   "titulo": "Sinfonía n.º 40, K. 550: III. Menuetto. Allegretto – Trio",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_3._Menuetto,_Allegretto-Trio.ogg",
+     "licencia": "EEF OAL-1",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "fenalik",
+   "titulo": "Don Giovanni, K. 527: obertura",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Don_Giovanni_-_Overt%C3%BCre.ogg",
+     "licencia": "EEF OAL-1",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "paris-1794",
+   "titulo": "Cuarteto K. 421: IV. Allegro ma non troppo",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_IV._Allegro_ma_non_troppo_-_Pi%C3%B9_allegro_(Musopen_String_Quartet).flac",
+     "licencia": "Public domain",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "el-comite",
+   "titulo": "Cuarteto K. 421: II. Andante",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_II._Andante_(Musopen_String_Quartet).flac",
+     "licencia": "Public domain",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "taberna",
+   "titulo": "Cuarteto K. 421: III. Minuetto. Allegretto",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_III._Minuetto_(Allegretto)_(Musopen_String_Quartet).flac",
+     "licencia": "Public domain",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "zann",
+   "titulo": "Cuarteto «Disonancias», K. 465: I. Adagio – Allegro",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Mozart;_String_Quartet_No._15_In_C_Major_%22Les_Dissonances%22_K465,_I._Adagio-Allegro.ogg",
+     "licencia": "CC0",
+     "interpretes": "Quatuor Mosaïques?"
+    }
+   ]
+  },
+  {
+   "clave": "catacumbas",
+   "titulo": "Réquiem en re menor, K. 626: Introitus y Kyrie",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-01-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "guillotina",
+   "titulo": "Réquiem, K. 626: Dies irae, Tuba mirum, Rex tremendae",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-02-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-03-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-04-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "cementerio",
+   "titulo": "Réquiem, K. 626: Recordare, Confutatis, Lacrimosa",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-05-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-06-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-07-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "epilogo",
+   "titulo": "Réquiem, K. 626: Domine Jesu, Hostias, Sanctus, Benedictus, Agnus Dei, Lux aeterna",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-08-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-09-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-10-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-11-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-12-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    },
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-13-Mozart_Requiem_Mass.ogg",
+     "licencia": "CC BY-SA 3.0",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
+   "clave": "motivo-investigacion",
+   "titulo": "Sinfonía n.º 40, K. 550: II. Andante",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_2._Andante.ogg",
+     "licencia": "EEF OAL-1",
+     "interpretes": ""
+    }
+   ]
+  },
+  {
+   "clave": "motivo-persecucion",
+   "titulo": "Sinfonía n.º 40, K. 550: IV. Allegro assai",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_4._Allegro_assai.ogg",
+     "licencia": "EEF OAL-1",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  }
+ ],
+ "freesound": [
+  {
+   "clave": "gentio-motin",
+   "id": "384401",
+   "autor": "FillMat",
+   "titulo": "Crowd/Mob/Riot Noise (Voices Only) - 14 people, 2 minutes HENRY VI"
+  },
+  {
+   "clave": "fuego",
+   "id": "382616",
+   "autor": "Davor",
+   "titulo": "Fire crackling in fireplace"
+  },
+  {
+   "clave": "goteo",
+   "id": "177958",
+   "autor": "Sclolex",
+   "titulo": "Water Dripping in Cave.wav"
+  },
+  {
+   "clave": "viento",
+   "id": "620539",
+   "autor": "AbolGuga",
+   "titulo": "Howling Wind.aif"
+  },
+  {
+   "clave": "taberna",
+   "id": "651364",
+   "autor": "dazzamoo",
+   "titulo": "background_chatter_tavern.wav"
+  },
+  {
+   "clave": "campanas",
+   "id": "871101",
+   "autor": "SignatureSoundsOrg",
+   "titulo": "Soundscape_Church_Bells_Multiple_Churches_Processed"
+  },
+  {
+   "clave": "carruaje",
+   "id": "438190",
+   "autor": "craigsmith",
+   "titulo": "G18-12-Horses on Cobblestones.wav"
+  },
+  {
+   "clave": "lluvia",
+   "id": "197213",
+   "autor": "ragamuffin",
+   "titulo": "city-night-rain-light"
+  },
+  {
+   "clave": "tormenta",
+   "id": "376810",
+   "autor": "Alex_hears_things",
+   "titulo": "LONG THUNDER ROLLS AND HEAVY RAIN.wav"
+  },
+  {
+   "clave": "guillotina",
+   "id": "669293",
+   "autor": "Jorgemaca",
+   "titulo": "Guillotine Slam.mp3"
+  },
+  {
+   "clave": "tambores",
+   "id": "561814",
+   "autor": "waldschrat1510",
+   "titulo": "marching_snare_with_reverb.wav"
+  },
+  {
+   "clave": "mosquete",
+   "id": "538795",
+   "autor": "bruno.auzet",
+   "titulo": "old musket bang.wav"
+  },
+  {
+   "clave": "espadas",
+   "id": "518992",
+   "autor": "Amaiguri",
+   "titulo": "SwordClash.wav"
+  },
+  {
+   "clave": "aullido",
+   "id": "500646",
+   "autor": "betchkal",
+   "titulo": "Cooper Creek 20160313_014852 solitary wolf howl very clear.wav"
+  },
+  {
+   "clave": "grunido",
+   "id": "869056",
+   "autor": "SignatureSoundsOrg",
+   "titulo": "Monster_Growls_Grunts_10"
+  },
+  {
+   "clave": "puerta",
+   "id": "406192",
+   "autor": "kyles",
+   "titulo": "door wood heavy hotel open close creak echo handle deadbolt Gaza 2016.wav"
+  },
+  {
+   "clave": "cadenas",
+   "id": "235534",
+   "autor": "simosco",
+   "titulo": "chains rattling.wav"
+  },
+  {
+   "clave": "ratas",
+   "id": "143125",
+   "autor": "Zabuhailo",
+   "titulo": "ratSqueak.wav"
+  },
+  {
+   "clave": "vitores",
+   "id": "264377",
+   "autor": "HowardV",
+   "titulo": "small crowd cheering"
+  },
+  {
+   "clave": "pasos",
+   "id": "637555",
+   "autor": "kyles",
+   "titulo": "footsteps shoes walk hard floor stone patio nice.flac"
+  },
+  {
+   "clave": "caballos",
+   "id": "479730",
+   "autor": "craigsmith",
+   "titulo": "R13-59-Horses Approach and By.wav"
+  },
+  {
+   "clave": "violin",
+   "id": "378459",
+   "autor": "Cunningar0807",
+   "titulo": "Violins Suspense 1.wav"
+  },
+  {
+   "clave": "latido",
+   "id": "332819",
+   "autor": "loudernoises",
+   "titulo": "heartbeat-80bpm"
+  },
+  {
+   "clave": "golpes-puerta",
+   "id": "119833",
+   "autor": "kbnevel",
+   "titulo": "DoorKnock_heavy.aif"
+  },
+  {
+   "clave": "cristal",
+   "id": "758207",
+   "autor": "LukaCafuka",
+   "titulo": "glass-panel-shattering"
+  }
+ ]
+}

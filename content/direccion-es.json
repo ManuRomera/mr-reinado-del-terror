@@ -1,0 +1,2527 @@
+{
+ "schema": 1,
+ "id": "mr-reinado-del-terror",
+ "title": "MR- El Reinado del Terror",
+ "version": "1.0.0",
+ "author": "Manuel Romera Chinchilla",
+ "license": "Uso privado",
+ "settings": {
+  "fade": 3.5,
+  "motifs": [
+   {
+    "id": "investigacion",
+    "label": "Investigación",
+    "icon": "magnifying-glass",
+    "music": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "motivo-investigacion"
+     ]
+    }
+   },
+   {
+    "id": "persecucion",
+    "label": "Persecución",
+    "icon": "person-running",
+    "music": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "motivo-persecucion"
+     ]
+    }
+   },
+   {
+    "id": "terror",
+    "label": "El Terror",
+    "icon": "skull",
+    "music": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "guillotina"
+     ]
+    }
+   },
+   {
+    "id": "mitos",
+    "label": "Los Mitos",
+    "icon": "eye",
+    "music": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "zann"
+     ]
+    }
+   },
+   {
+    "id": "muerte",
+    "label": "Muerte y duelo",
+    "icon": "cross",
+    "music": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "cementerio"
+     ]
+    }
+   },
+   {
+    "id": "intriga",
+    "label": "Intriga",
+    "icon": "mask",
+    "music": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "el-comite"
+     ]
+    }
+   }
+  ],
+  "effects": [
+   {
+    "label": "La cuchilla",
+    "icon": "skull",
+    "sound": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "sfx-guillotina"
+     ]
+    }
+   },
+   {
+    "label": "Mosquete",
+    "icon": "gun",
+    "sound": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "sfx-mosquete"
+     ]
+    }
+   },
+   {
+    "label": "Latido",
+    "icon": "heart-pulse",
+    "sound": {
+     "flag": [
+      "mr-reinado-del-terror",
+      "slug",
+      "sfx-latido"
+     ]
+    }
+   }
+  ],
+  "markers": {
+   "clocks": [
+    {
+     "id": "calaveras",
+     "label": "El Coro de Calaveras",
+     "segments": 10,
+     "public": false,
+     "announce": false,
+     "phrases": [
+      "Las carretas no dejan de llegar a la plaza.",
+      "Más cabezas que nunca: la Ley de Pradial acelera los juicios.",
+      "Los perros de París aúllan sin motivo.",
+      "Los guillotinados ya no están quietos en sus fosas.",
+      "Sueños de un trono en el centro del universo.",
+      "Las calaveras de las catacumbas parecen cantar.",
+      "Una nota que nadie toca se oye en toda la ciudad.",
+      "El cielo nocturno se abre como un ojo.",
+      "Festival del Ser Supremo, 8 de junio: Robespierre en el Campo de Marte.",
+      "Diez mil almas: el Coro canta y el Ojo de Azathoth se abre."
+     ]
+    },
+    {
+     "id": "sospecha",
+     "label": "Bajo sospecha",
+     "segments": 4,
+     "public": true,
+     "announce": true,
+     "phrases": [
+      "Alguien os ha visto hablar con quien no debíais.",
+      "Un vecino os denuncia ante la sección.",
+      "Agentes de la policía secreta os siguen.",
+      "Orden de arresto: el Tribunal Revolucionario os espera."
+     ]
+    },
+    {
+     "id": "conde",
+     "label": "El hambre del conde",
+     "segments": 4,
+     "public": false,
+     "announce": false,
+     "phrases": [
+      "Desaparece otro niño de Poissy.",
+      "Fenalik pone sus ojos en Melodie.",
+      "El conde envía sus invitaciones.",
+      "La velada: el conde se alimenta."
+     ]
+    }
+   ],
+   "milestones": [
+    {
+     "id": "cementerio",
+     "label": "El incidente del cementerio",
+     "public": true
+    },
+    {
+     "id": "panfleto",
+     "label": "¿Qué es el tercer estado?",
+     "public": true
+    },
+    {
+     "id": "imprenta",
+     "label": "El asesinato en la imprenta",
+     "public": true
+    },
+    {
+     "id": "informe",
+     "label": "El informe de Malon",
+     "public": true
+    },
+    {
+     "id": "panuelo",
+     "label": "El pañuelo bordado «M. A.»",
+     "public": true
+    },
+    {
+     "id": "invitacion",
+     "label": "La invitación de Fenalik",
+     "public": true
+    },
+    {
+     "id": "sotano",
+     "label": "El sótano de Fenalik",
+     "public": true
+    },
+    {
+     "id": "rigault-1794",
+     "label": "El ciudadano Rigault en las catacumbas",
+     "public": true
+    },
+    {
+     "id": "gul",
+     "label": "La entrevista con el gul",
+     "public": true
+    },
+    {
+     "id": "vacio",
+     "label": "El vacío supremo",
+     "public": true
+    },
+    {
+     "id": "cuentas",
+     "label": "El libro de cuentas",
+     "public": true
+    },
+    {
+     "id": "zann",
+     "label": "Dietrich Zann y la Música del Más Allá",
+     "public": true
+    },
+    {
+     "id": "hoja",
+     "label": "La hoja con el sello de Rigault",
+     "public": true
+    }
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e00"
+    ]
+   },
+   "order": 0,
+   "name": "París, 1789-1794",
+   "reading": {
+    "uuid": "JournalEntry.TGyBL4r13AAHClog.JournalEntryPage.WqOEhCOFDTUF8DG5"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "tema-reinado"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campanas",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-campanas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/00-portada.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e01"
+    ]
+   },
+   "order": 1,
+   "name": "Prólogo de 1794: la plaza de la Revolución",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.my9A9E04FX2MguNm"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "guillotina"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gentío amotinado",
+     "icon": "people-group",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-gentio-motin"
+      ]
+     }
+    },
+    {
+     "label": "Redoble de tambor",
+     "icon": "drum",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-tambores"
+      ]
+     }
+    },
+    {
+     "label": "La cuchilla",
+     "icon": "skull",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-guillotina"
+      ]
+     }
+    },
+    {
+     "label": "Vítores",
+     "icon": "hands-clapping",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-vitores"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.K6erYhhN8cKPvRZ7"
+     },
+     "label": "Revolucionario"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.43wpyg9MJ3pGrCtj"
+     },
+     "label": "Pueblo llano"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/01-plaza-revolucion.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e02"
+    ]
+   },
+   "order": 2,
+   "name": "El cuartel de la guardia",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.7uGiMQ8wIW6oj9G5"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "taberna"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Fuego en la chimenea",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-fuego"
+      ]
+     }
+    },
+    {
+     "label": "Redoble de tambor",
+     "icon": "drum",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-tambores"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.BPqHccnB7YvuQkxk"
+     },
+     "label": "Capitán Louis Malon"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.QxNuFs7K4qkMQ5Pd"
+     },
+     "label": "Soldado"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/15-cuartel.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e03"
+    ]
+   },
+   "order": 3,
+   "name": "El cementerio de los Inocentes",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.7uGiMQ8wIW6oj9G5"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "cementerio"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Cadenas",
+     "icon": "link",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-cadenas"
+      ]
+     }
+    },
+    {
+     "label": "Caballos",
+     "icon": "horse-head",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-caballos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.BPqHccnB7YvuQkxk"
+     },
+     "label": "Capitán Louis Malon"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.7p61vfeYfyBOszPL"
+     },
+     "label": "Doctor Lucien Rigault"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.anCM6pEO5CcxSh2j"
+     },
+     "label": "El gul que antaño fuera Guillaume"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/02-cementerio.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e04"
+    ]
+   },
+   "order": 4,
+   "name": "Las catacumbas",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.j5VjTc9HWHCTptSm"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "catacumbas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Goteo en la galería",
+     "icon": "droplet",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-goteo"
+      ]
+     }
+    },
+    {
+     "label": "Ratas",
+     "icon": "otter",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-ratas"
+      ]
+     }
+    },
+    {
+     "label": "Gruñido",
+     "icon": "paw",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-grunido"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.anCM6pEO5CcxSh2j"
+     },
+     "label": "El gul que antaño fuera Guillaume"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.7p61vfeYfyBOszPL"
+     },
+     "label": "Doctor Lucien Rigault"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/03-catacumbas.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e05"
+    ]
+   },
+   "order": 5,
+   "name": "Las calles de París: la panadería",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.j5VjTc9HWHCTptSm"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "paris-1789"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gentío amotinado",
+     "icon": "people-group",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-gentio-motin"
+      ]
+     }
+    },
+    {
+     "label": "Caballos",
+     "icon": "horse-head",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-caballos"
+      ]
+     }
+    },
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.43wpyg9MJ3pGrCtj"
+     },
+     "label": "Pueblo llano"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.QxNuFs7K4qkMQ5Pd"
+     },
+     "label": "Soldado"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.JOtqfB60P5CNA8US"
+     },
+     "label": "Ayuda 3 · ¿Qué es el tercer estado? (panfleto)"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.n5RgF5uVq0hjakd5"
+     },
+     "label": "Ayuda 4 · ¿Qué es el tercer estado? (cartel pintado)"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/04-calle-panaderia.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e06"
+    ]
+   },
+   "order": 6,
+   "name": "La imprenta de Raymond",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.rpEtE1TLCEEh260v"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "motivo-investigacion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Ratas",
+     "icon": "otter",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-ratas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.JOtqfB60P5CNA8US"
+     },
+     "label": "Ayuda 3 · ¿Qué es el tercer estado? (panfleto)"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/05-imprenta.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e07"
+    ]
+   },
+   "order": 7,
+   "name": "Versalles: la galería de los Espejos",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.5Q1io3PDEUVTDC1w"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "versalles"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Violín",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-violin"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.R5AuZ5P5nm9H0YAk"
+     },
+     "label": "Rey Luis XVI"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.G3Hc22toIaI81rLw"
+     },
+     "label": "Reina María Antonieta"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.W3OV82ziG36XrFan"
+     },
+     "label": "Conde Benoit"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.mYfK5ZvuEmDlNlw5"
+     },
+     "label": "Melodie Benoit"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.iFc5xi8n3DxuZ6u2"
+     },
+     "label": "Aristócrata"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/06-versalles-galeria.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e08"
+    ]
+   },
+   "order": 8,
+   "name": "Versalles: los jardines",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.ALYmZxQEktndfxug"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "versalles"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Caballos",
+     "icon": "horse-head",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-caballos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.mYfK5ZvuEmDlNlw5"
+     },
+     "label": "Melodie Benoit"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.iFc5xi8n3DxuZ6u2"
+     },
+     "label": "Aristócrata"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.oNe0RRmbMolZVDSO"
+     },
+     "label": "Lacayo de Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/07-versalles-jardines.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e09"
+    ]
+   },
+   "order": 9,
+   "name": "Poissy",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.Odne6eof36OzjIeD"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "paris-1789"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campanas",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-campanas"
+      ]
+     }
+    },
+    {
+     "label": "Caballos",
+     "icon": "horse-head",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-caballos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.43wpyg9MJ3pGrCtj"
+     },
+     "label": "Pueblo llano"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/08-poissy.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e10"
+    ]
+   },
+   "order": 10,
+   "name": "La mansión del conde Fenalik",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.vVwlQRvtNbmiSjSq"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "fenalik"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Carruaje en el empedrado",
+     "icon": "horse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-carruaje"
+      ]
+     }
+    },
+    {
+     "label": "Aullido",
+     "icon": "moon",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-aullido"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.oNe0RRmbMolZVDSO"
+     },
+     "label": "Lacayo de Fenalik"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.rA9WjISKE12NKbOF"
+     },
+     "label": "Conde Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/09-mansion-exterior.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e11"
+    ]
+   },
+   "order": 11,
+   "name": "La velada de los horrores: el comedor",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.bCL82ibu20U0PV7C"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "fenalik"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Fuego en la chimenea",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-fuego"
+      ]
+     }
+    },
+    {
+     "label": "Violín",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-violin"
+      ]
+     }
+    },
+    {
+     "label": "Cristales rotos",
+     "icon": "wine-glass",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-cristal"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.rA9WjISKE12NKbOF"
+     },
+     "label": "Conde Fenalik"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.wwwQ7RCGF0azC9oP"
+     },
+     "label": "Céline Bessette"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.4Kkp1WkFNQ3t0EGG"
+     },
+     "label": "Dietrich Zann"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.oNe0RRmbMolZVDSO"
+     },
+     "label": "Lacayo de Fenalik"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.iFc5xi8n3DxuZ6u2"
+     },
+     "label": "Aristócrata"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/10-comedor-fenalik.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e12"
+    ]
+   },
+   "order": 12,
+   "name": "La danza de la muerte: el salón de baile",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.sTVFqupLDb5BSofu"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "taberna"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Violín",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-violin"
+      ]
+     }
+    },
+    {
+     "label": "Cristales rotos",
+     "icon": "wine-glass",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-cristal"
+      ]
+     }
+    },
+    {
+     "label": "Espadas",
+     "icon": "khanda",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-espadas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.rA9WjISKE12NKbOF"
+     },
+     "label": "Conde Fenalik"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.qbAREwgayCrNDo6w"
+     },
+     "label": "Protovampiro"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.iFc5xi8n3DxuZ6u2"
+     },
+     "label": "Aristócrata"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/11-salon-baile.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e13"
+    ]
+   },
+   "order": 13,
+   "name": "El sótano de Fenalik",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.sTVFqupLDb5BSofu"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "cementerio"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Goteo en la galería",
+     "icon": "droplet",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-goteo"
+      ]
+     }
+    },
+    {
+     "label": "Cadenas",
+     "icon": "link",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-cadenas"
+      ]
+     }
+    },
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.rA9WjISKE12NKbOF"
+     },
+     "label": "Conde Fenalik"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.qbAREwgayCrNDo6w"
+     },
+     "label": "Protovampiro"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/12-sotano-fenalik.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e14"
+    ]
+   },
+   "order": 14,
+   "name": "El bosque de Saint-Germain",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.sTVFqupLDb5BSofu"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "motivo-persecucion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Aullido",
+     "icon": "moon",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-aullido"
+      ]
+     }
+    },
+    {
+     "label": "Caballos",
+     "icon": "horse-head",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-caballos"
+      ]
+     }
+    },
+    {
+     "label": "Mosquete",
+     "icon": "gun",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-mosquete"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.QxNuFs7K4qkMQ5Pd"
+     },
+     "label": "Soldado"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.rA9WjISKE12NKbOF"
+     },
+     "label": "Conde Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/13-bosque-saint-germain.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e15"
+    ]
+   },
+   "order": 15,
+   "name": "La toma de la Bastilla",
+   "reading": {
+    "uuid": "JournalEntry.oiuphoFnkYAmPxTK.JournalEntryPage.UWxP4FLXlZID4NNm"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "guillotina"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gentío amotinado",
+     "icon": "people-group",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-gentio-motin"
+      ]
+     }
+    },
+    {
+     "label": "Mosquete",
+     "icon": "gun",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-mosquete"
+      ]
+     }
+    },
+    {
+     "label": "Redoble de tambor",
+     "icon": "drum",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-tambores"
+      ]
+     }
+    },
+    {
+     "label": "Vítores",
+     "icon": "hands-clapping",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-vitores"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.43wpyg9MJ3pGrCtj"
+     },
+     "label": "Pueblo llano"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.QxNuFs7K4qkMQ5Pd"
+     },
+     "label": "Soldado"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.K6erYhhN8cKPvRZ7"
+     },
+     "label": "Revolucionario"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.QSZwtPxX4jqmPs5Q"
+     },
+     "label": "Ayuda 8 · Declaración de los Derechos del Hombre y del Ciudadano"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/14-bastilla.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e16"
+    ]
+   },
+   "order": 16,
+   "name": "Una taberna de los sansculottes",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.s8bSb2M4LSpr1Hdg"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "taberna"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Taberna",
+     "icon": "beer-mug-empty",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-taberna"
+      ]
+     }
+    },
+    {
+     "label": "Vítores",
+     "icon": "hands-clapping",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-vitores"
+      ]
+     }
+    },
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.K6erYhhN8cKPvRZ7"
+     },
+     "label": "Revolucionario"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.gP3xHaJ0VwTVwefn"
+     },
+     "label": "Louis Julien Simon Héron"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.A0uNAX5jQblxCay6"
+     },
+     "label": "Agente de la policía secreta"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.RqK0eCBQo3XXNWUm"
+     },
+     "label": "Ayuda 7 · Mapa de París, 1794 (jugadores)"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/16-taberna.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e17"
+    ]
+   },
+   "order": 17,
+   "name": "Las catacumbas en 1794: el corredor de los cráneos",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.CwdZ7REJqCxrFqi4"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "catacumbas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Goteo en la galería",
+     "icon": "droplet",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-goteo"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.EkzcX1Hd4LOH9zyA"
+     },
+     "label": "Ciudadano Lucien Rigault"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.GstTTx0M7DBh6HjG"
+     },
+     "label": "Guillotinado"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/20-corredor-craneos.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e18"
+    ]
+   },
+   "order": 18,
+   "name": "El banquete de los gules",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.0AT6zbkEZvyWE5bN"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "catacumbas"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Goteo en la galería",
+     "icon": "droplet",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-goteo"
+      ]
+     }
+    },
+    {
+     "label": "Gruñido",
+     "icon": "paw",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-grunido"
+      ]
+     }
+    },
+    {
+     "label": "Ratas",
+     "icon": "otter",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-ratas"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.anCM6pEO5CcxSh2j"
+     },
+     "label": "El gul que antaño fuera Guillaume"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.moOYTtQvNW9QiBz3"
+     },
+     "label": "Gul del banquete"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.GstTTx0M7DBh6HjG"
+     },
+     "label": "Guillotinado"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/19-banquete-gules.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e19"
+    ]
+   },
+   "order": 19,
+   "name": "El Comité de Salvación Pública",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.BH737Z9YgIbu0ErZ"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "el-comite"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.879c70UWJey67o1Y"
+     },
+     "label": "Maximilien Robespierre"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.A0uNAX5jQblxCay6"
+     },
+     "label": "Agente de la policía secreta"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/17-comite.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e20"
+    ]
+   },
+   "order": 20,
+   "name": "La prisión",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.BH737Z9YgIbu0ErZ"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "cementerio"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Cadenas",
+     "icon": "link",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-cadenas"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.BPqHccnB7YvuQkxk"
+     },
+     "label": "Capitán Louis Malon"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.W3OV82ziG36XrFan"
+     },
+     "label": "Conde Benoit"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.A0uNAX5jQblxCay6"
+     },
+     "label": "Agente de la policía secreta"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.gygtB8Z0BE6en9id"
+     },
+     "label": "Ayuda 1 · Informe del capitán Louis Malon"
+    },
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.OV5oFEVMAgE0HZ6V"
+     },
+     "label": "Ayuda 2 · Diario anónimo de un soldado"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/23-prision.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e21"
+    ]
+   },
+   "order": 21,
+   "name": "Las habitaciones del ciudadano Rigault",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.mqUmSKgTR8ivfJmF"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "motivo-investigacion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.EkzcX1Hd4LOH9zyA"
+     },
+     "label": "Ciudadano Lucien Rigault"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.dV25qvFpPV46RirE"
+     },
+     "label": "Criado de Rigault"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.EEMUhUlCZovN64ab"
+     },
+     "label": "Ayuda 5 · El vacío supremo"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/18-consulta-rigault.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e22"
+    ]
+   },
+   "order": 22,
+   "name": "El ático de Zann",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.Vipw4130qFuR1CaJ"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "zann"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Violín",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-violin"
+      ]
+     }
+    },
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.4Kkp1WkFNQ3t0EGG"
+     },
+     "label": "Dietrich Zann"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.wwwQ7RCGF0azC9oP"
+     },
+     "label": "Céline Bessette"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.YkVQ2uogkWzW7HPC"
+     },
+     "label": "Hieronymus Zann"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/21-atico-zann.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e23"
+    ]
+   },
+   "order": 23,
+   "name": "El teatro Feydeau",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.9kWoTImW1oCJSugZ"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "paris-1794"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Violín",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-violin"
+      ]
+     }
+    },
+    {
+     "label": "Vítores",
+     "icon": "hands-clapping",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-vitores"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.4Kkp1WkFNQ3t0EGG"
+     },
+     "label": "Dietrich Zann"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.UisD4TyvU5TAnxWA"
+     },
+     "label": "Gaston Moreau"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.llUUYYfa5nHYX4wa"
+     },
+     "label": "Madame Bossat"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/22-teatro-feydeau.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e24"
+    ]
+   },
+   "order": 24,
+   "name": "La carreta de los condenados",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.eGwKkfUBsHhQz3vO"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "guillotina"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gentío amotinado",
+     "icon": "people-group",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-gentio-motin"
+      ]
+     }
+    },
+    {
+     "label": "Carruaje en el empedrado",
+     "icon": "horse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-carruaje"
+      ]
+     }
+    },
+    {
+     "label": "Redoble de tambor",
+     "icon": "drum",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-tambores"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.K6erYhhN8cKPvRZ7"
+     },
+     "label": "Revolucionario"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.4Kkp1WkFNQ3t0EGG"
+     },
+     "label": "Dietrich Zann"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/25-carreta.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e25"
+    ]
+   },
+   "order": 25,
+   "name": "La guillotina",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.eGwKkfUBsHhQz3vO"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "guillotina"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gentío amotinado",
+     "icon": "people-group",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-gentio-motin"
+      ]
+     }
+    },
+    {
+     "label": "Redoble de tambor",
+     "icon": "drum",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-tambores"
+      ]
+     }
+    },
+    {
+     "label": "La cuchilla",
+     "icon": "skull",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-guillotina"
+      ]
+     }
+    },
+    {
+     "label": "Vítores",
+     "icon": "hands-clapping",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-vitores"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.EkzcX1Hd4LOH9zyA"
+     },
+     "label": "Ciudadano Lucien Rigault"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.879c70UWJey67o1Y"
+     },
+     "label": "Maximilien Robespierre"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.4Kkp1WkFNQ3t0EGG"
+     },
+     "label": "Dietrich Zann"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/01-plaza-revolucion.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e26"
+    ]
+   },
+   "order": 26,
+   "name": "El trono de Azathoth",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.aVHWkpN0tXmFMWIS"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "zann"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Violín",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-violin"
+      ]
+     }
+    },
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    },
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.smi4iAllMIsl4e4A"
+     },
+     "label": "Cazador espectral"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/24-trono-azathoth.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e27"
+    ]
+   },
+   "order": 27,
+   "name": "Epílogo",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.imI3t83bzy4ID1Ju"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "epilogo"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Campanas",
+     "icon": "bell",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-campanas"
+      ]
+     }
+    },
+    {
+     "label": "Lluvia",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/00-portada.webp",
+   "stage": {
+    "mode": "horizon",
+    "eye": 0.42
+   }
+  }
+ ]
+}

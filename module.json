@@ -1,0 +1,75 @@
+{
+  "id": "mr-reinado-del-terror",
+  "title": "MR- El Reinado del Terror",
+  "version": "1.0.0",
+  "description": "El Reinado del Terror (Chaosium/Edge) lista para dirigir en La llamada de Cthulhu 7.ª edición: París, 1789 y 1794. El libro entero en diarios con cada tirada enlazada al sistema CoC7, los seis investigadores pregenerados, PNJ y monstruos con retrato y figura, 8 ayudas de juego, 11 planos, El vacío supremo, 28 escenas ilustradas, banda sonora de Mozart (grabaciones libres) y la barra de MR- Dirección configurada escena a escena. Uso privado: necesitas el libro.",
+  "authors": [
+    {
+      "name": "Manuel Romera Chinchilla",
+      "url": "https://github.com/ManuRomera"
+    }
+  ],
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13",
+    "maximum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/mr-reinado.css"
+  ],
+  "languages": [
+    {
+      "lang": "es",
+      "name": "Español",
+      "path": "lang/es.json"
+    }
+  ],
+  "relationships": {
+    "systems": [
+      {
+        "id": "CoC7",
+        "type": "system",
+        "compatibility": {
+          "minimum": "8.0",
+          "verified": "8.16"
+        }
+      }
+    ],
+    "recommends": [
+      {
+        "id": "mr-direccion",
+        "type": "module",
+        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json"
+      }
+    ]
+  },
+  "packs": [
+    {
+      "name": "aventura",
+      "label": "MR- El Reinado del Terror",
+      "path": "packs/aventura",
+      "type": "Adventure",
+      "system": "CoC7",
+      "ownership": {
+        "PLAYER": "NONE",
+        "ASSISTANT": "OWNER"
+      }
+    }
+  ],
+  "url": "https://github.com/ManuRomera/mr-reinado-del-terror",
+  "manifest": "https://github.com/ManuRomera/mr-reinado-del-terror/releases/latest/download/module.json",
+  "download": "https://github.com/ManuRomera/mr-reinado-del-terror/releases/download/v1.0.0/mr-reinado-del-terror.zip",
+  "readme": "https://github.com/ManuRomera/mr-reinado-del-terror#readme",
+  "changelog": "https://github.com/ManuRomera/mr-reinado-del-terror/blob/main/CHANGELOG.md",
+  "license": "https://github.com/ManuRomera/mr-reinado-del-terror/blob/main/NOTICE.md",
+  "media": [
+    {
+      "type": "cover",
+      "url": "https://raw.githubusercontent.com/ManuRomera/mr-reinado-del-terror/main/assets/cover.webp",
+      "caption": "El Reinado del Terror"
+    }
+  ]
+}

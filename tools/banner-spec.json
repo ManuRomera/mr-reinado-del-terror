@@ -1,0 +1,212 @@
+[
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   176,
+   32,
+   38
+  ],
+  "kicker": "París · 1789 y 1794",
+  "title": [
+   "EL REINADO",
+   "DEL TERROR"
+  ],
+  "subtitle": [
+   "Los Mitos de Cthulhu en la Revolución francesa"
+  ],
+  "upper_subtitle": true,
+  "subtitle_track": 0.006,
+  "tagline": [
+   "Aventura para La llamada de Cthulhu 7.ª ed. · CoC7 · Foundry VTT v13 · MR- Dirección"
+  ],
+  "fonts": {
+   "kicker": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    1
+   ],
+   "title": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    2
+   ],
+   "subtitle": [
+    "/System/Library/Fonts/Supplemental/Bodoni 72 Smallcaps Book.ttf",
+    0
+   ],
+   "tagline": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    214,
+    72,
+    80
+   ],
+   "title": [
+    244,
+    236,
+    220
+   ],
+   "subtitle": [
+    214,
+    72,
+    80
+   ],
+   "tagline": [
+    228,
+    216,
+    198
+   ]
+  },
+  "title_max": 0.17,
+  "title_track": 0.02,
+  "title_lead": 1.0,
+  "out": "docs/img/banner.webp",
+  "size": [
+   1600,
+   560
+  ]
+ },
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   176,
+   32,
+   38
+  ],
+  "kicker": "París · 1789 y 1794",
+  "title": [
+   "EL REINADO",
+   "DEL TERROR"
+  ],
+  "subtitle": [
+   "Los Mitos de Cthulhu en la Revolución francesa"
+  ],
+  "upper_subtitle": true,
+  "subtitle_track": 0.006,
+  "tagline": [
+   "Aventura para La llamada de Cthulhu 7.ª ed. · CoC7 · Foundry VTT v13 · MR- Dirección"
+  ],
+  "fonts": {
+   "kicker": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    1
+   ],
+   "title": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    2
+   ],
+   "subtitle": [
+    "/System/Library/Fonts/Supplemental/Bodoni 72 Smallcaps Book.ttf",
+    0
+   ],
+   "tagline": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    214,
+    72,
+    80
+   ],
+   "title": [
+    244,
+    236,
+    220
+   ],
+   "subtitle": [
+    214,
+    72,
+    80
+   ],
+   "tagline": [
+    228,
+    216,
+    198
+   ]
+  },
+  "title_max": 0.17,
+  "title_track": 0.02,
+  "title_lead": 1.0,
+  "out": "assets/cover.webp",
+  "size": [
+   1280,
+   720
+  ]
+ },
+ {
+  "src": "art_src/raw/escena-00-portada.png",
+  "focus": 0.5,
+  "accent": [
+   176,
+   32,
+   38
+  ],
+  "kicker": "París · 1789 y 1794",
+  "title": [
+   "EL REINADO",
+   "DEL TERROR"
+  ],
+  "subtitle": [
+   "Los Mitos de Cthulhu en la Revolución francesa"
+  ],
+  "upper_subtitle": true,
+  "subtitle_track": 0.006,
+  "tagline": [
+   "Aventura para La llamada de Cthulhu 7.ª ed. · CoC7 · Foundry VTT v13 · MR- Dirección"
+  ],
+  "fonts": {
+   "kicker": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    1
+   ],
+   "title": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    2
+   ],
+   "subtitle": [
+    "/System/Library/Fonts/Supplemental/Bodoni 72 Smallcaps Book.ttf",
+    0
+   ],
+   "tagline": [
+    "/System/Library/Fonts/Supplemental/Didot.ttc",
+    0
+   ]
+  },
+  "colors": {
+   "kicker": [
+    214,
+    72,
+    80
+   ],
+   "title": [
+    244,
+    236,
+    220
+   ],
+   "subtitle": [
+    214,
+    72,
+    80
+   ],
+   "tagline": [
+    228,
+    216,
+    198
+   ]
+  },
+  "title_max": 0.17,
+  "title_track": 0.02,
+  "title_lead": 1.0,
+  "out": "docs/img/social.png",
+  "size": [
+   1280,
+   640
+  ]
+ }
+]

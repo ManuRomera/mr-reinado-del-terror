@@ -1,0 +1,24 @@
+{
+  "MRT": {
+    "Importar": {
+      "Titulo": "El Reinado del Terror",
+      "Aviso": "¿Importar la aventura en este mundo? Se añadirán diarios, fichas, objetos, escenas y listas de audio en carpetas propias; no se toca nada de lo que ya tienes.",
+      "Si": "Importar",
+      "No": "Ahora no",
+      "Empieza": "Importando El Reinado del Terror…",
+      "Hecho": "Aventura importada. Abre «00 · Cómo usar este módulo» para empezar.",
+      "SinPack": "No se encuentra el compendio de la aventura."
+    },
+    "Ajustes": {
+      "piel": {
+        "Name": "Piel «París, 1789» en fichas y tiradas",
+        "Hint": "Da a las fichas, tarjetas de tirada y diálogos de CoC7 el aspecto del módulo (papel de pliego, tinta y rojo revolucionario). Sigue el tema claro u oscuro de Foundry."
+      },
+      "importar": {
+        "Name": "Importar la aventura",
+        "Hint": "Vuelve a importar la aventura desde el compendio (no borra nada; Foundry pregunta si hay que reemplazar)."
+      }
+    },
+    "DescripcionMundo": "París, 1789 y 1794. Unos soldados del rey se cruzan con un vampiro en vísperas de la Revolución; cinco años después, en pleno Terror, la ciudad entera está a punto de ser sepultada. Una aventura de La llamada de Cthulhu."
+  }
+}
