@@ -1,7 +1,7 @@
 {
   "id": "mr-reinado-del-terror",
   "title": "MR- El Reinado del Terror",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "El Reinado del Terror (Chaosium/Edge) lista para dirigir en La llamada de Cthulhu 7.ª edición: París, 1789 y 1794. El libro entero en diarios con cada tirada enlazada al sistema CoC7, los seis investigadores pregenerados, PNJ y monstruos con retrato y figura, 8 ayudas de juego, 11 planos, El vacío supremo, 28 escenas ilustradas, banda sonora de Mozart (grabaciones libres) y la barra de MR- Dirección configurada escena a escena. Necesitas el libro.",
   "authors": [
     {
@@ -42,7 +42,10 @@
       {
         "id": "mr-direccion",
         "type": "module",
-        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json"
+        "manifest": "https://github.com/ManuRomera/mr-direccion/releases/latest/download/module.json",
+        "compatibility": {
+          "minimum": "0.13.0"
+        }
       }
     ]
   },
@@ -61,7 +64,7 @@
   ],
   "url": "https://github.com/ManuRomera/mr-reinado-del-terror",
   "manifest": "https://github.com/ManuRomera/mr-reinado-del-terror/releases/latest/download/module.json",
-  "download": "https://github.com/ManuRomera/mr-reinado-del-terror/releases/download/v1.0.0/mr-reinado-del-terror.zip",
+  "download": "https://github.com/ManuRomera/mr-reinado-del-terror/releases/download/v1.1.0/mr-reinado-del-terror.zip",
   "readme": "https://github.com/ManuRomera/mr-reinado-del-terror#readme",
   "changelog": "https://github.com/ManuRomera/mr-reinado-del-terror/blob/main/CHANGELOG.md",
   "license": "https://github.com/ManuRomera/mr-reinado-del-terror/blob/main/NOTICE.md",

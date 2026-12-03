@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.1.0 — 3 de diciembre de 2026
+
+- **MR- Dirección integrada escena a escena.** Cada fondo tiene su perspectiva medida sobre la propia imagen (horizonte y escala tomados de puertas, mesas, toneles, ruedas y faroles) y sus puntos de suelo, así que «Colocar el reparto» deja a cada personaje con su tamaño real y pisando el suelo, y al moverlo crece o mengua con la profundidad. Escenas sin suelo (la portada y la visión de Azathoth) usan un tamaño fijo.
+- **El cuadro de selección no crece:** con MR- Dirección 0.13.0 la figura se agranda en la imagen y la ficha conserva un cuadro de una casilla a sus pies.
+- El paquete de Dirección y los créditos ya no dicen «uso privado».
+
 ## 1.0.0 — 2 de diciembre de 2026
 
 Primera versión.

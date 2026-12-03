@@ -241,7 +241,7 @@ antes de empezar.</li></ul>""", 1),
         pagina(j, "creditos", "Créditos y licencias", f"""
 <p><i>El Reinado del Terror</i> es una aventura de Mark Morrison, con textos adicionales de Penelope Love, James Coquillat y Darren Watson, para
 <i>La llamada de Cthulhu</i> 7.ª edición, publicada por Chaosium Inc. y en español por Edge Studio (2021). Call of Cthulhu es una marca registrada
-de Chaosium Inc. Este módulo es de uso privado para quien tenga el libro.</p>
+de Chaosium Inc. Este módulo es para quien tenga el libro.</p>
 <p>Adaptación a Foundry, escenas, retratos y figuras: Manuel Romera Chinchilla (MR-).</p>
 <h2>Música</h2><p>Wolfgang Amadeus Mozart (1756-1791), grabaciones libres de Wikimedia Commons (dominio público, CC0, CC BY-SA 3.0 y
 EFF Open Audio License); las licencias con atribución obligan a citar la fuente:</p><ul>{musica}</ul>
@@ -546,13 +546,52 @@ ETIQ_MUS = {"tema-reinado": "El Reinado del Terror", "paris-1789": "París, 1789
             "motivo-persecucion": "persecución"}
 
 
+# Perspectiva de cada fondo (medida sobre la imagen con objetos de tamaño conocido: puertas, mesas, toneles, ruedas, faroles):
+# eye = horizonte (altura de la cámara) en fracción del alto; k = escala de una persona de 1,75 m sobre ese horizonte
+# (k > 1 cámara más baja que la cabeza; k < 1 vista elevada); a = puntos del suelo donde la barra coloca a los personajes.
+# Sin entrada → sin perspectiva (tamaño fijo): portada y la visión de Azathoth, donde nadie pisa suelo.
+PERSPECTIVA = {
+    "01-plaza-revolucion": (0.62, 0.74, [(0.12, 0.93), (0.25, 0.95), (0.35, 0.9), (0.42, 0.97), (0.2, 0.88)]),
+    "02-cementerio": (0.50, 1.07, [(0.55, 0.8), (0.65, 0.76), (0.45, 0.88), (0.72, 0.85), (0.6, 0.93)]),
+    "03-catacumbas": (0.42, 1.05, [(0.6, 0.78), (0.75, 0.75), (0.68, 0.85), (0.86, 0.8), (0.5, 0.9)]),
+    "04-calle-panaderia": (0.55, 1.05, [(0.75, 0.78), (0.86, 0.72), (0.65, 0.88), (0.5, 0.92), (0.8, 0.9)]),
+    "05-imprenta": (0.35, 1.10, [(0.45, 0.7), (0.55, 0.68), (0.35, 0.75), (0.62, 0.73), (0.45, 0.8)]),
+    "06-versalles-galeria": (0.67, 1.07, [(0.6, 0.85), (0.72, 0.82), (0.5, 0.9), (0.8, 0.88), (0.65, 0.95), (0.88, 0.8)]),
+    "07-versalles-jardines": (0.53, 0.70, [(0.7, 0.85), (0.78, 0.75), (0.62, 0.92), (0.85, 0.68), (0.55, 0.82)]),
+    "08-poissy": (0.71, 1.08, [(0.5, 0.85), (0.62, 0.83), (0.4, 0.9), (0.7, 0.9), (0.55, 0.95), (0.8, 0.85)]),
+    "09-mansion-exterior": (0.67, 1.08, [(0.45, 0.9), (0.56, 0.92), (0.38, 0.95), (0.66, 0.93), (0.74, 0.97)]),
+    "10-comedor-fenalik": (0.52, 1.10, [(0.88, 0.72), (0.93, 0.8), (0.82, 0.88), (0.96, 0.95), (0.75, 0.97)]),
+    "11-salon-baile": (0.46, 1.12, [(0.5, 0.68), (0.4, 0.75), (0.6, 0.72), (0.3, 0.85), (0.55, 0.85), (0.72, 0.62)]),
+    "12-sotano-fenalik": (0.38, 1.05, [(0.5, 0.82), (0.4, 0.75), (0.62, 0.78), (0.55, 0.92), (0.68, 0.88)]),
+    "13-bosque-saint-germain": (0.59, 1.08, [(0.45, 0.8), (0.55, 0.78), (0.35, 0.88), (0.65, 0.92), (0.4, 0.95), (0.75, 0.97)]),
+    "14-bastilla": (0.64, 0.85, [(0.45, 0.82), (0.55, 0.85), (0.35, 0.9), (0.62, 0.9), (0.5, 0.95), (0.68, 0.8)]),
+    "15-cuartel": (0.56, 1.09, [(0.82, 0.72), (0.88, 0.8), (0.78, 0.9), (0.7, 0.97), (0.9, 0.95)]),
+    "16-taberna": (0.46, 1.09, [(0.26, 0.86), (0.45, 0.82), (0.6, 0.71), (0.7, 0.69), (0.22, 0.96)]),  # pasillos entre mesas
+    "17-comite": (0.50, 1.08, [(0.3, 0.74), (0.45, 0.73), (0.6, 0.73), (0.75, 0.74), (0.9, 0.9)]),
+    "18-consulta-rigault": (0.35, 1.09, [(0.42, 0.72), (0.55, 0.74), (0.68, 0.72), (0.78, 0.85), (0.9, 0.92)]),
+    "19-banquete-gules": (0.47, 1.00, [(0.78, 0.72), (0.88, 0.82), (0.62, 0.64), (0.95, 0.95), (0.7, 0.68)]),
+    "20-corredor-craneos": (0.53, 1.08, [(0.68, 0.75), (0.75, 0.8), (0.62, 0.88), (0.8, 0.92), (0.72, 0.7)]),
+    "21-atico-zann": (0.15, 1.08, [(0.4, 0.78), (0.55, 0.8), (0.7, 0.82), (0.3, 0.9), (0.85, 0.78)]),
+    "22-teatro-feydeau": (0.50, 1.20, [(0.4, 0.75), (0.55, 0.74), (0.7, 0.75), (0.48, 0.72), (0.62, 0.72)]),  # sobre el escenario
+    "23-prision": (0.30, 1.10, [(0.45, 0.8), (0.55, 0.85), (0.62, 0.78), (0.5, 0.93), (0.38, 0.9)]),
+    "25-carreta": (0.56, 1.08, [(0.75, 0.8), (0.82, 0.75), (0.68, 0.92), (0.88, 0.88), (0.6, 0.97)]),
+}
+
+
+def escenario(img):
+    if img not in PERSPECTIVA:
+        return {"method": "none"}
+    eye, k, a = PERSPECTIVA[img]
+    return {"method": "manual", "eye": eye, "k": k, "anchors": [list(p) for p in a]}
+
+
 def direccion():
     ref = lambda k: {"flag": [MOD, "slug", k]}
     cue = lambda k: {"label": ETIQ[k.split("-", 1)[1]], "icon": ICONO[k.split("-", 1)[1]], "sound": ref(k)}
     motivos = [("investigacion", "Investigación", "magnifying-glass", "motivo-investigacion"), ("persecucion", "Persecución", "person-running", "motivo-persecucion"),
                ("terror", "El Terror", "skull", "guillotina"), ("mitos", "Los Mitos", "eye", "zann"), ("muerte", "Muerte y duelo", "cross", "cementerio"),
                ("intriga", "Intriga", "mask", "el-comite")]
-    pack = {"schema": 1, "id": MOD, "title": TITULO, "version": VERSION, "author": "Manuel Romera Chinchilla", "license": "Uso privado",
+    pack = {"schema": 1, "id": MOD, "title": TITULO, "version": VERSION, "author": "Manuel Romera Chinchilla", "license": "Texto y planos © Chaosium / Edge; arte, música y código según NOTICE.md",
             "settings": {"fade": 3.5,
                          "motifs": [{"id": i, "label": l, "icon": c, "music": ref(m)} for i, l, c, m in motivos],
                          "effects": [cue("sfx-guillotina"), cue("sfx-mosquete"), cue("sfx-latido")],
@@ -587,7 +626,7 @@ def direccion():
             "music": ref(mus), "motifs": None, "cues": [cue(c) for c in cues], "ambient": None,
             "figures": [{"ref": {"uuid": f"Actor.{ACTOR_ID[f]}"}, "label": nombres[f].split(" (")[0]} for f in figs],
             "handouts": [{"ref": {"uuid": PAGINAS[f"ayuda:{n}"]}, "label": f"Ayuda {n} · {AYUDAS[n][0]}"} for n in ays],
-            "notes": "", "thumb": A(f"escenas/thumbs/{img}.webp"), "stage": {"mode": "horizon", "eye": 0.42}})
+            "notes": "", "thumb": A(f"escenas/thumbs/{img}.webp"), "stage": escenario(img)})
     json.dump(pack, open(R / "content" / "direccion-es.json", "w"), ensure_ascii=False, indent=1)
     return pack
 
