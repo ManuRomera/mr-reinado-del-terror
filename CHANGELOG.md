@@ -1,5 +1,18 @@
 # Cambios
 
+## 1.2.0 — 17 de diciembre de 2026
+
+- **Fichas del Apéndice A como en el libro.** Cada personaje y monstruo tiene su título y su línea en cursiva («Capitán Malon» · *41 años,
+  militar de carrera*), la tabla de características limpia, los rótulos *Combate* y *Habilidades*, un ataque por línea y los apartados
+  (Idiomas, Armadura, Equipo, Hechizos, Pérdida de Cordura, capacidades especiales) con su etiqueta en negrita. Antes salían mezclados en
+  un solo párrafo y sin título.
+- **Primeros planos con profundidad** en 23 escenas: los objetos del frente (la plataforma de la guillotina, el carro de huesos, mesas,
+  camas, estatuas, cañones…) van como baldosas recortadas a su silueta y cada ficha toma la altura de sus pies, así que quien pasa por
+  detrás queda tapado. Los mundos ya importados se ponen al día al cargar.
+- **Estatura**: Hieronymus, el niño, sale con su altura y el cazador espectral con sus dos metros (MR- Dirección 0.15.0 o posterior).
+- **Marca de las figuras más discreta**, en la bota o el bajo de la ropa.
+- Compatible y comprobado con Foundry v14.
+
 ## 1.1.0 — 3 de diciembre de 2026
 
 - **MR- Dirección integrada escena a escena.** Cada fondo tiene su perspectiva medida sobre la propia imagen (horizonte y escala tomados de puertas, mesas, toneles, ruedas y faroles) y sus puntos de suelo, así que «Colocar el reparto» deja a cada personaje con su tamaño real y pisando el suelo, y al moverlo crece o mengua con la profundidad. Escenas sin suelo (la portada y la visión de Azathoth) usan un tamaño fijo.

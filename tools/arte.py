@@ -156,7 +156,7 @@ def figura(im, lado=1024, visible=0.96, pie=0.02):
     alto = round(lado * visible); ancho = round(im.width * alto / im.height)
     if ancho > lado: ancho, alto = lado, round(im.height * lado / im.width)
     im = im.resize((ancho, alto), Image.LANCZOS); out = Image.new("RGBA", (lado, lado), (0, 0, 0, 0))
-    out.alpha_composite(im, ((lado - ancho) // 2, round(lado * (1 - pie)) - alto)); return marca.hombro(out)
+    out.alpha_composite(im, ((lado - ancho) // 2, round(lado * (1 - pie)) - alto)); return marca.pie(out)
 
 
 def redondo(cab, lado=400):
@@ -186,7 +186,7 @@ def post(a):
             cab = fig.crop((0, 0, fig.width, min(fig.height, int(fig.width * 0.95))))
             ret = Image.new("RGBA", (512, 512), (40, 33, 24, 255)); c = cab.copy(); c.thumbnail((512, 512))
             ret.alpha_composite(c, ((512 - c.width) // 2, 0)); guarda(marca.esquina(ret.convert("RGB")), f"actores/retratos/{clave}.webp")
-            guarda(marca.discreta(redondo(cab), 329, 329, 17, contraste=.22), f"actores/tokens/{clave}.webp")
+            guarda(marca.discreta(redondo(cab), 329, 329, 17, contraste=.12), f"actores/tokens/{clave}.webp")
         print("hecho", tipo, clave)
 
 

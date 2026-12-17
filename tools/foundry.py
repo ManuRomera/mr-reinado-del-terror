@@ -12,6 +12,7 @@ from PIL import Image
 R = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(R / "tools")); sys.path.insert(0, "/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca")
 import marca  # noqa: E402
+from fichas import fichas  # noqa: E402
 from datos import ACTORES, BASE, hab_info, TOMOS, OBJETOS, ITEM_ICONO  # noqa: E402
 from ayudas import AYUDAS, MAPAS  # noqa: E402
 
@@ -76,6 +77,7 @@ def libro():
         if b["tipo"] == "h2" and t == "DÍAS DEL TERROR": continue
         if b["tipo"] == "h2" and t.startswith("La infoben"): b = dict(b, tipo="p", html="Los pobres sufren el aumento del desempleo y la inflación. En la capital, el pan se raciona y la")
         if t in CAMBIA: b = dict(b, html=CAMBIA[t])
+        if b["html"].startswith("APENDICE I "): b = dict(b, html=b["html"][11:])   # cabecera de página colada por el OCR
         if t == "PRÓLOGO DE 1794": b = dict(b, html="Introducción para los jugadores: prólogo de 1794")
         for rx, nuevo in ARRANQUES:
             if re.search(rx, b["html"]): b = dict(b, html=re.sub(rx, nuevo, b["html"]))
@@ -83,6 +85,7 @@ def libro():
             out[-1] = dict(out[-1], html=out[-1]["html"] + " " + b["html"]); continue
         if b["tipo"] == "h3" and t in PAGINA: b = dict(b, tipo="h2")
         out.append(b)
+    out = fichas(out)   # Apéndice A: fichas como en el libro (tools/fichas.py)
     # párrafo partido por un recuadro o una cita intercalada: se une y el recuadro pasa detrás
     i = 0
     while i < len(out):
@@ -156,7 +159,7 @@ def bloques_html(bs):
         elif t == "h3": out.append(f"<h3>{html.escape(titulo(h))}</h3>" if len(h) < 70 else f"<p>{h}</p>")
         elif t == "nota": out.append(f'<div class="keeper-notes"><div class="keeper-body"><p>{h}</p></div></div>')
         elif t == "lectura": out.append(f'<div class="keeper-read-aloud"><div class="keeper-body"><p>{h}</p></div></div>')
-        elif t == "tabla": out.append(h)
+        elif t in ("tabla", "html"): out.append(h)
         else: out.append(f"<p>{h}</p>")
     cierra()
     return "\n".join(out)
@@ -420,7 +423,11 @@ def actor(a, slug=None, nombre=None, figura=None):
                            "texture": {"src": A(f"actores/figuras/{figura}.webp"), "scaleX": 1, "scaleY": 1},
                            "width": 1, "height": 1, "disposition": 1 if pj else (-1 if a["carpeta"] in malos else 0), "ring": {"enabled": False}},
         "items": items, "effects": [], "folder": FOLD[("Actor", a["carpeta"])], "sort": 0, "ownership": {"default": 0},
-        "flags": {MOD: {"slug": slug, "figura": figura}}}
+        "flags": {MOD: {"slug": slug, "figura": figura}, **({"mr-direccion": {"stature": ESTATURA[figura]}} if figura in ESTATURA else {})}}
+
+
+# Estatura respecto a una persona para MR- Dirección (0.15+): el niño Hieronymus y el cazador espectral, de dos metros.
+ESTATURA = {"hieronymus": 0.55, "cazador": 1.15}
 
 
 def actores():
@@ -503,13 +510,28 @@ ESC = [
 ]
 
 
+PRIMER = json.load(open(R / "content" / "primer-plano.json")) if (R / "content" / "primer-plano.json").exists() else {}
+
+
+def primeros_planos(slug, img, w, h):
+    """Objetos de primer plano (tools/profundidad.py): una baldosa por objeto, recortada a su silueta, a elevación = altura de su base
+    ×100. scripts/primer-plano.mjs da a cada ficha la elevación de sus pies ×100: quien está detrás del objeto queda tapado y quien está
+    delante, encima. La marca animada va por encima de todo (1000). Bloqueadas y sin desvanecerse."""
+    return [{"_id": fid(f"tile:{slug}:primer-plano:{n}"), "texture": {"src": o["src"], "scaleX": 1, "scaleY": 1, "tint": "#ffffff", "alphaThreshold": 0.75,
+                                                                     "fit": "fill", "anchorX": 0.5, "anchorY": 0.5},
+             "x": round(o["x"] * w), "y": round(o["y"] * h), "width": round(o["w"] * w), "height": round(o["h"] * h),
+             "elevation": round(o["base"] * 100, 2), "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
+             "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": False, "autoplay": False, "volume": 0},
+             "flags": {MOD: {"primerPlano": o["base"]}}} for n, o in enumerate(PRIMER.get(img, []))]
+
+
 def escena(i, slug, img, ruta, nombre, carpeta, nav):
     (R / "assets" / "marca").mkdir(exist_ok=True)
     w, h = Image.open(R / "assets" / ruta).size
     mx, my, mw, mh = marca.caja_animada(w, h)
     tile = {"_id": fid(f"tile:{slug}"), "texture": {"src": A("marca/mr-marca.webm"), "scaleX": 1, "scaleY": 1, "tint": "#ffffff", "alphaThreshold": 0,
                                                      "fit": "fill", "anchorX": 0.5, "anchorY": 0.5},
-            "x": mx, "y": my, "width": mw, "height": mh, "elevation": 0, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
+            "x": mx, "y": my, "width": mw, "height": mh, "elevation": 1000, "sort": 0, "rotation": 0, "alpha": 1, "hidden": False, "locked": True,
             "restrictions": {"light": False, "weather": False}, "occlusion": {"mode": 0, "alpha": 0}, "video": {"loop": True, "autoplay": True, "volume": 0}, "flags": {}}
     thumb = ruta.replace("escenas/", "escenas/thumbs/") if ruta.startswith("escenas/") else ruta.replace(".webp", "-mini.webp")
     return {"_id": fid(f"escena:{slug}"), "name": nombre, "navName": nombre.split(" · ")[-1], "active": False, "navigation": nav, "navOrder": i,
@@ -517,7 +539,7 @@ def escena(i, slug, img, ruta, nombre, carpeta, nav):
             "width": w, "height": h, "padding": 0, "backgroundColor": "#120c0b",
             "grid": {"type": 0, "size": 160, "style": "solidLines", "thickness": 1, "color": "#000000", "alpha": 0, "distance": 1, "units": "m"},
             "tokenVision": False, "fog": {"exploration": False}, "environment": {"darknessLevel": 0}, "initial": None,
-            "playlist": None, "playlistSound": None, "walls": [], "lights": [], "tokens": [], "notes": [], "tiles": [tile], "drawings": [], "sounds": [],
+            "playlist": None, "playlistSound": None, "walls": [], "lights": [], "tokens": [], "notes": [], "tiles": [tile] + primeros_planos(slug, img, w, h), "drawings": [], "sounds": [],
             "templates": [], "regions": [], "thumb": A(thumb), "folder": FOLD[("Scene", carpeta)], "sort": i * 100,
             "ownership": {"default": 0}, "flags": {MOD: {"slug": slug, "escena": i}}}
 
@@ -546,36 +568,7 @@ ETIQ_MUS = {"tema-reinado": "El Reinado del Terror", "paris-1789": "París, 1789
             "motivo-persecucion": "persecución"}
 
 
-# Perspectiva de cada fondo (medida sobre la imagen con objetos de tamaño conocido: puertas, mesas, toneles, ruedas, faroles):
-# eye = horizonte (altura de la cámara) en fracción del alto; k = escala de una persona de 1,75 m sobre ese horizonte
-# (k > 1 cámara más baja que la cabeza; k < 1 vista elevada); a = puntos del suelo donde la barra coloca a los personajes.
-# Sin entrada → sin perspectiva (tamaño fijo): portada y la visión de Azathoth, donde nadie pisa suelo.
-PERSPECTIVA = {
-    "01-plaza-revolucion": (0.62, 0.74, [(0.12, 0.93), (0.25, 0.95), (0.35, 0.9), (0.42, 0.97), (0.2, 0.88)]),
-    "02-cementerio": (0.50, 1.07, [(0.55, 0.8), (0.65, 0.76), (0.45, 0.88), (0.72, 0.85), (0.6, 0.93)]),
-    "03-catacumbas": (0.42, 1.05, [(0.6, 0.78), (0.75, 0.75), (0.68, 0.85), (0.86, 0.8), (0.5, 0.9)]),
-    "04-calle-panaderia": (0.55, 1.05, [(0.75, 0.78), (0.86, 0.72), (0.65, 0.88), (0.5, 0.92), (0.8, 0.9)]),
-    "05-imprenta": (0.35, 1.10, [(0.45, 0.7), (0.55, 0.68), (0.35, 0.75), (0.62, 0.73), (0.45, 0.8)]),
-    "06-versalles-galeria": (0.67, 1.07, [(0.6, 0.85), (0.72, 0.82), (0.5, 0.9), (0.8, 0.88), (0.65, 0.95), (0.88, 0.8)]),
-    "07-versalles-jardines": (0.53, 0.70, [(0.7, 0.85), (0.78, 0.75), (0.62, 0.92), (0.85, 0.68), (0.55, 0.82)]),
-    "08-poissy": (0.71, 1.08, [(0.5, 0.85), (0.62, 0.83), (0.4, 0.9), (0.7, 0.9), (0.55, 0.95), (0.8, 0.85)]),
-    "09-mansion-exterior": (0.67, 1.08, [(0.45, 0.9), (0.56, 0.92), (0.38, 0.95), (0.66, 0.93), (0.74, 0.97)]),
-    "10-comedor-fenalik": (0.52, 1.10, [(0.88, 0.72), (0.93, 0.8), (0.82, 0.88), (0.96, 0.95), (0.75, 0.97)]),
-    "11-salon-baile": (0.46, 1.12, [(0.5, 0.68), (0.4, 0.75), (0.6, 0.72), (0.3, 0.85), (0.55, 0.85), (0.72, 0.62)]),
-    "12-sotano-fenalik": (0.38, 1.05, [(0.5, 0.82), (0.4, 0.75), (0.62, 0.78), (0.55, 0.92), (0.68, 0.88)]),
-    "13-bosque-saint-germain": (0.59, 1.08, [(0.45, 0.8), (0.55, 0.78), (0.35, 0.88), (0.65, 0.92), (0.4, 0.95), (0.75, 0.97)]),
-    "14-bastilla": (0.64, 0.85, [(0.45, 0.82), (0.55, 0.85), (0.35, 0.9), (0.62, 0.9), (0.5, 0.95), (0.68, 0.8)]),
-    "15-cuartel": (0.56, 1.09, [(0.82, 0.72), (0.88, 0.8), (0.78, 0.9), (0.7, 0.97), (0.9, 0.95)]),
-    "16-taberna": (0.46, 1.09, [(0.26, 0.86), (0.45, 0.82), (0.6, 0.71), (0.7, 0.69), (0.22, 0.96)]),  # pasillos entre mesas
-    "17-comite": (0.50, 1.08, [(0.3, 0.74), (0.45, 0.73), (0.6, 0.73), (0.75, 0.74), (0.9, 0.9)]),
-    "18-consulta-rigault": (0.35, 1.09, [(0.42, 0.72), (0.55, 0.74), (0.68, 0.72), (0.78, 0.85), (0.9, 0.92)]),
-    "19-banquete-gules": (0.47, 1.00, [(0.78, 0.72), (0.88, 0.82), (0.62, 0.64), (0.95, 0.95), (0.7, 0.68)]),
-    "20-corredor-craneos": (0.53, 1.08, [(0.68, 0.75), (0.75, 0.8), (0.62, 0.88), (0.8, 0.92), (0.72, 0.7)]),
-    "21-atico-zann": (0.15, 1.08, [(0.4, 0.78), (0.55, 0.8), (0.7, 0.82), (0.3, 0.9), (0.85, 0.78)]),
-    "22-teatro-feydeau": (0.50, 1.20, [(0.4, 0.75), (0.55, 0.74), (0.7, 0.75), (0.48, 0.72), (0.62, 0.72)]),  # sobre el escenario
-    "23-prision": (0.30, 1.10, [(0.45, 0.8), (0.55, 0.85), (0.62, 0.78), (0.5, 0.93), (0.38, 0.9)]),
-    "25-carreta": (0.56, 1.08, [(0.75, 0.8), (0.82, 0.75), (0.68, 0.92), (0.88, 0.88), (0.6, 0.97)]),
-}
+from perspectiva import PERSPECTIVA  # noqa: E402
 
 
 def escenario(img):
@@ -643,6 +636,8 @@ def main():
                 "cards": [], "combats": [], "folders": carpetas(), "flags": {MOD: {"version": VERSION}}}
     (R / "_data").mkdir(exist_ok=True)
     json.dump([aventura], open(R / "_data" / "aventura.json", "w"), ensure_ascii=False)
+    # para el script: los objetos de primer plano de cada escena (los mundos importados antes de la 1.2.0 los reciben al cargar)
+    json.dump({f"e{i:02d}": PRIMER[e[0]] for i, e in enumerate(ESC) if e[0] in PRIMER}, open(R / "content" / "primer-plano-escenas.json", "w"), indent=1)
     pack = direccion()
     faltan = [e[7] for e in ESC if e[7] not in PAGINAS and e[7] not in TITULOS]
     n = sum(len(d["pages"]) for d in js)

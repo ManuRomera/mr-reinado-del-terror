@@ -27,6 +27,15 @@
 .journal-entry-page p.mrt-lugar { font-weight: bold; border-left: 3px solid var(--mrt-ocre); padding-left: .5em; }
 .journal-entry-page p.mrt-lema { font-style: italic; color: var(--mrt-ocre-2); font-size: 1.05em; }
 .journal-entry-page p.mrt-stat { font-family: "Courier New", monospace; font-size: .92em; background: rgba(163, 34, 43, .07); padding: .4em .6em; border-radius: 3px; }
+.journal-entry-page h3.mrt-ficha { margin: 1.4em 0 0; border-bottom: 1px solid var(--mrt-ocre); }
+.journal-entry-page p.mrt-sub { margin: .1em 0 .5em; }
+.journal-entry-page table.mrt-caracteristicas { width: auto; margin: .3em 0 .6em; border: none; background: none; }
+.journal-entry-page table.mrt-caracteristicas td { padding: .1em 1.2em .1em 0; border: none; background: none; }
+.journal-entry-page p.mrt-rotulo { margin: .7em 0 .15em; color: #9b1c24; }
+.theme-dark .journal-entry-page p.mrt-rotulo, .journal-entry-page.theme-dark p.mrt-rotulo { color: #e5767c; }
+.journal-entry-page p.mrt-ataque, .journal-entry-page p.mrt-apartado { margin: .15em 0; padding-left: 1.2em; text-indent: -1.2em; }
+.journal-entry-page p.mrt-nota-ficha { margin: .2em 0; font-size: .92em; }
+.journal-entry-page table.mrt-caracteristicas strong, .journal-entry-page p.mrt-apartado strong, .journal-entry-page p.mrt-rotulo strong { font-weight: 700; }
 .journal-entry-page.image figure img, .journal-entry-page.image img { box-shadow: 0 6px 24px rgba(0, 0, 0, .45); }
 
 /* ---------- piel de CoC7 ---------- */

@@ -1,10 +1,38 @@
+import { registrarPrimerPlano, elevacionPies } from "./primer-plano.mjs";
 // MR- El Reinado del Terror: importación de la aventura, paquete de MR- Dirección, piel de CoC7 y portada del mundo.
 const ID = "mr-reinado-del-terror";
 const PACK = `${ID}.aventura`;
 const t = (k) => game.i18n.localize(`MRT.${k}`);
 const raiz = (x) => x?.[0] ?? x;
 
+/** Primeros planos: una baldosa por objeto delantero (mesas, barras, sillas…) a la altura de su base; las fichas toman la de sus pies
+ *  (primer-plano.mjs), así quien está detrás queda tapado y quien está delante, encima. Los mundos importados antes de la 1.3.0 se
+ *  ponen al día: fuera la baldosa única de la 1.2.0, la marca animada sube por encima de todo y las fichas ya puestas se reordenan. */
+async function primerosPlanos() {
+  let mapa;
+  try { mapa = await (await fetch(`modules/${ID}/content/primer-plano-escenas.json`)).json(); } catch { return; }
+  for (const scene of game.scenes) {
+    const slug = scene.flags?.[ID]?.slug;
+    if (!slug) continue;
+    const marca = scene.tiles.filter((t) => t.texture.src?.endsWith("marca/mr-marca.webm") && t.elevation < 1000);
+    if (marca.length) await scene.updateEmbeddedDocuments("Tile", marca.map((t) => ({ _id: t.id, elevation: 1000 })));
+    const objetos = mapa[slug];
+    if (!objetos?.length || scene.tiles.some((t) => typeof t.flags?.[ID]?.primerPlano === "number")) continue;
+    const viejas = scene.tiles.filter((t) => t.flags?.[ID]?.primerPlano === true).map((t) => t.id);
+    if (viejas.length) await scene.deleteEmbeddedDocuments("Tile", viejas);
+    const W = scene.width, H = scene.height;
+    await scene.createEmbeddedDocuments("Tile", objetos.map((o) => ({
+      texture: { src: o.src, alphaThreshold: 0.75 }, x: Math.round(o.x * W), y: Math.round(o.y * H), width: Math.round(o.w * W),
+      height: Math.round(o.h * H), elevation: Math.round(o.base * 10000) / 100, locked: true, occlusion: { mode: 0, alpha: 0 },
+      restrictions: { light: false, weather: false }, flags: { [ID]: { primerPlano: o.base } }
+    })));
+    const fichas = scene.tokens.map((t) => ({ _id: t.id, elevation: elevacionPies(scene, t._source.x, t._source.y, t._source.height) }));
+    if (fichas.length) await scene.updateEmbeddedDocuments("Token", fichas, { mrPrimerPlano: true, animate: false });
+  }
+}
+
 Hooks.once("init", () => {
+  registrarPrimerPlano();
   game.settings.register(ID, "piel", {
     name: "MRT.Ajustes.piel.Name", hint: "MRT.Ajustes.piel.Hint", scope: "client", config: true, type: Boolean, default: true,
     onChange: (v) => document.body.classList.toggle("mrt-piel-on", v)
@@ -77,6 +105,6 @@ Hooks.once("ready", async () => {
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }) };
   if (!game.user.isGM) return;
-  if (importada()) return ponerPortada();
+  if (importada()) { await primerosPlanos(); return ponerPortada(); }
   await importar({ preguntar: !mundoVacio() });
 });

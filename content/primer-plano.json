@@ -1,0 +1,320 @@
+{
+ "01-plaza-revolucion": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/01-plaza-revolucion-1.webp",
+   "x": 0.428515625,
+   "y": 0.5986111111111111,
+   "w": 0.57109375,
+   "h": 0.40069444444444446,
+   "base": 1.0
+  }
+ ],
+ "02-cementerio": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/02-cementerio-1.webp",
+   "x": 0.000390625,
+   "y": 0.5979166666666667,
+   "w": 0.401171875,
+   "h": 0.4013888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/02-cementerio-2.webp",
+   "x": 0.848828125,
+   "y": 0.6173611111111111,
+   "w": 0.15078125,
+   "h": 0.3819444444444444,
+   "base": 1.0
+  }
+ ],
+ "03-catacumbas": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/03-catacumbas-1.webp",
+   "x": 0.378515625,
+   "y": 0.6479166666666667,
+   "w": 0.123046875,
+   "h": 0.3145833333333333,
+   "base": 0.96
+  }
+ ],
+ "04-calle-panaderia": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/04-calle-panaderia-1.webp",
+   "x": 0.000390625,
+   "y": 0.6479166666666667,
+   "w": 0.401171875,
+   "h": 0.35138888888888886,
+   "base": 1.0
+  }
+ ],
+ "05-imprenta": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/05-imprenta-1.webp",
+   "x": 0.487890625,
+   "y": 0.7479166666666667,
+   "w": 0.51171875,
+   "h": 0.2513888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/05-imprenta-2.webp",
+   "x": 0.000390625,
+   "y": 0.39791666666666664,
+   "w": 0.22265625,
+   "h": 0.6013888888888889,
+   "base": 1.0
+  }
+ ],
+ "06-versalles-galeria": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/06-versalles-galeria-1.webp",
+   "x": 0.000390625,
+   "y": 0.0006944444444444445,
+   "w": 0.1609375,
+   "h": 0.9319444444444445,
+   "base": 0.93
+  }
+ ],
+ "07-versalles-jardines": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/07-versalles-jardines-1.webp",
+   "x": 0.000390625,
+   "y": 0.19791666666666666,
+   "w": 0.301171875,
+   "h": 0.8013888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/07-versalles-jardines-2.webp",
+   "x": 0.878515625,
+   "y": 0.5979166666666667,
+   "w": 0.12109375,
+   "h": 0.4013888888888889,
+   "base": 1.0
+  }
+ ],
+ "08-poissy": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/08-poissy-1.webp",
+   "x": 0.000390625,
+   "y": 0.7576388888888889,
+   "w": 0.3609375,
+   "h": 0.24166666666666667,
+   "base": 1.0
+  }
+ ],
+ "09-mansion-exterior": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/09-mansion-exterior-1.webp",
+   "x": 0.000390625,
+   "y": 0.15625,
+   "w": 0.17109375,
+   "h": 0.7965277777777777,
+   "base": 0.95
+  }
+ ],
+ "10-comedor-fenalik": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/10-comedor-fenalik-1.webp",
+   "x": 0.000390625,
+   "y": 0.6173611111111111,
+   "w": 0.78046875,
+   "h": 0.3819444444444444,
+   "base": 1.0
+  }
+ ],
+ "11-salon-baile": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/11-salon-baile-1.webp",
+   "x": 0.51875,
+   "y": 0.7576388888888889,
+   "w": 0.2828125,
+   "h": 0.21458333333333332,
+   "base": 0.97
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/11-salon-baile-2.webp",
+   "x": 0.000390625,
+   "y": 0.7979166666666667,
+   "w": 0.301171875,
+   "h": 0.2013888888888889,
+   "base": 1.0
+  }
+ ],
+ "12-sotano-fenalik": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/12-sotano-fenalik-1.webp",
+   "x": 0.000390625,
+   "y": 0.6777777777777778,
+   "w": 0.401171875,
+   "h": 0.3215277777777778,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/12-sotano-fenalik-2.webp",
+   "x": 0.678515625,
+   "y": 0.5979166666666667,
+   "w": 0.32109375,
+   "h": 0.4013888888888889,
+   "base": 1.0
+  }
+ ],
+ "13-bosque-saint-germain": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/13-bosque-saint-germain-1.webp",
+   "x": 0.000390625,
+   "y": 0.6972222222222222,
+   "w": 0.351171875,
+   "h": 0.3020833333333333,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/13-bosque-saint-germain-2.webp",
+   "x": 0.778515625,
+   "y": 0.7409722222222223,
+   "w": 0.22109375,
+   "h": 0.25833333333333336,
+   "base": 1.0
+  }
+ ],
+ "14-bastilla": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/14-bastilla-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.351171875,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/14-bastilla-2.webp",
+   "x": 0.698828125,
+   "y": 0.7277777777777777,
+   "w": 0.30078125,
+   "h": 0.27152777777777776,
+   "base": 1.0
+  }
+ ],
+ "15-cuartel": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/15-cuartel-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.651171875,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  }
+ ],
+ "16-taberna": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/16-taberna-1.webp",
+   "x": 0.41875,
+   "y": 0.7173611111111111,
+   "w": 0.580859375,
+   "h": 0.28194444444444444,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/16-taberna-2.webp",
+   "x": 0.000390625,
+   "y": 0.4479166666666667,
+   "w": 0.201171875,
+   "h": 0.5513888888888889,
+   "base": 1.0
+  }
+ ],
+ "17-comite": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/17-comite-1.webp",
+   "x": 0.000390625,
+   "y": 0.6777777777777778,
+   "w": 0.851171875,
+   "h": 0.3215277777777778,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/17-comite-2.webp",
+   "x": 0.848828125,
+   "y": 0.6479166666666667,
+   "w": 0.15078125,
+   "h": 0.35138888888888886,
+   "base": 1.0
+  }
+ ],
+ "18-consulta-rigault": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/18-consulta-rigault-1.webp",
+   "x": 0.000390625,
+   "y": 0.7173611111111111,
+   "w": 0.601171875,
+   "h": 0.28194444444444444,
+   "base": 1.0
+  }
+ ],
+ "19-banquete-gules": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/19-banquete-gules-1.webp",
+   "x": 0.000390625,
+   "y": 0.6763888888888889,
+   "w": 0.56015625,
+   "h": 0.3229166666666667,
+   "base": 1.0
+  }
+ ],
+ "20-corredor-craneos": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/20-corredor-craneos-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.501171875,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  }
+ ],
+ "21-atico-zann": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/21-atico-zann-1.webp",
+   "x": 0.000390625,
+   "y": 0.39791666666666664,
+   "w": 0.32109375,
+   "h": 0.6013888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/21-atico-zann-2.webp",
+   "x": 0.778515625,
+   "y": 0.6972222222222222,
+   "w": 0.14296875,
+   "h": 0.2652777777777778,
+   "base": 0.96
+  }
+ ],
+ "23-prision": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/23-prision-1.webp",
+   "x": 0.000390625,
+   "y": 0.5479166666666667,
+   "w": 0.394140625,
+   "h": 0.4513888888888889,
+   "base": 1.0
+  },
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/23-prision-2.webp",
+   "x": 0.698828125,
+   "y": 0.6972222222222222,
+   "w": 0.30078125,
+   "h": 0.3020833333333333,
+   "base": 1.0
+  }
+ ],
+ "25-carreta": [
+  {
+   "src": "modules/mr-reinado-del-terror/assets/primer-plano/25-carreta-1.webp",
+   "x": 0.148828125,
+   "y": 0.39791666666666664,
+   "w": 0.502734375,
+   "h": 0.6013888888888889,
+   "base": 1.0
+  }
+ ]
+}

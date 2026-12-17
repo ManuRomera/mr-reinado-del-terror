@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ManuRomera"><img alt="Manu Romera · Digital RPG Design" src="https://raw.githubusercontent.com/ManuRomera/ManuRomera/main/badges/mr-firma.svg" height="28"></a>
-  <img alt="Foundry VTT v13" src="https://img.shields.io/badge/Foundry%20VTT-v13-F5C518?style=for-the-badge">
+  <img alt="Foundry VTT v13 | v14" src="https://img.shields.io/badge/Foundry%20VTT-v13%20%7C%20v14-F5C518?style=for-the-badge">
   <img alt="CoC7 8.16" src="https://img.shields.io/badge/CoC7-8.16-2E5D3A?style=for-the-badge">
   <img alt="MR- Dirección" src="https://img.shields.io/badge/MR--%20Direcci%C3%B3n-integrado-8C1C24?style=for-the-badge">
   <img alt="Castellano" src="https://img.shields.io/badge/idioma-ES-C8102E?style=for-the-badge">
@@ -35,6 +35,9 @@ sistema **CoC7** y con **MR- Dirección**.
   ficha redonda.
 - **Banda sonora de Mozart**, contemporáneo de la aventura: la Sinfonía n.º 40, los cuartetos K. 421 y «Disonancias», la obertura de
   *Don Giovanni* y el Réquiem, en grabaciones libres; 9 ambientes y 16 efectos (la cuchilla, tambores, gentío amotinado, mosquetes, aullidos…).
+- **Fichas del Apéndice A como en el libro**: nombre, línea en cursiva, características, *Combate* y *Habilidades* con un ataque por línea.
+- **Primeros planos con profundidad**: mesas, carros, estatuas y muebles del frente de 23 escenas van recortados por encima de las fichas,
+  así que quien pasa por detrás queda tapado y quien está delante, encima.
 - **Importación automática** en un mundo vacío y portada del mundo.
 
 ## Capturas

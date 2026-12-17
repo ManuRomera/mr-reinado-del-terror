@@ -25,7 +25,7 @@ jobs:
         run: |
           npm ci
           node scripts/build.mjs
-          for f in module.json packs/aventura/CURRENT scripts/main.mjs styles/mr-reinado.css lang/es.json content/direccion-es.json \
+          for f in module.json packs/aventura/CURRENT scripts/main.mjs styles/mr-reinado.css lang/es.json content/direccion-es.json content/primer-plano-escenas.json scripts/primer-plano.mjs \
                    assets/cover.webp assets/portada-mundo.webp assets/marca/mr-marca.webm assets/escenas/00-portada.webp \
                    assets/escenas/thumbs/00-portada.webp assets/actores/figuras/fenalik.webp assets/ayudas/ayuda-08.webp assets/mapas/paris-1789.webp \
                    assets/audio/musica/tema-reinado.ogg assets/audio/efectos/guillotina.ogg assets/audio/ambientes/gentio-motin.ogg NOTICE.md; do
