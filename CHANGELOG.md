@@ -1,5 +1,14 @@
 # Cambios
 
+## 1.3.0 — 17 de diciembre de 2026
+
+- **Variantes de ánimo para MR- Dirección** (0.17.0 o posterior): 54 figuras nuevas, el mismo personaje con otra postura y gesto, a la
+  misma escala y con los pies en el mismo sitio que su figura. Los seis investigadores tienen los cinco ánimos (asustado, combate,
+  investigación, herido, alegre); Malon, los dos Rigault, Zann, Céline, Hieronymus, Fenalik, Héron, Robespierre, Melodie, Benoit, el
+  soldado, el revolucionario, el agente de la policía secreta, el gul Guillaume y el protovampiro, los que les pide la aventura.
+- **Ánimo de escena**: al mostrar la toma de la Bastilla o el salón de baile, las figuras pasan a combate.
+- Los mundos ya importados reciben las variantes (y la estatura) al cargar, sin tocar las que haya puesto el máster.
+
 ## 1.2.0 — 17 de diciembre de 2026
 
 - **Fichas del Apéndice A como en el libro.** Cada personaje y monstruo tiene su título y su línea en cursiva («Capitán Malon» · *41 años,

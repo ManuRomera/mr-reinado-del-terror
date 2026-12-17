@@ -5,6 +5,23 @@ const PACK = `${ID}.aventura`;
 const t = (k) => game.i18n.localize(`MRT.${k}`);
 const raiz = (x) => x?.[0] ?? x;
 
+/** Variantes de ánimo y estatura para MR- Dirección en mundos importados antes de la 1.3.0: solo a los actores del módulo que aún no
+ *  tienen variantes, para no pisar las que haya puesto el máster. */
+async function animosActores() {
+  let mapa;
+  try { mapa = await (await fetch(`modules/${ID}/content/animos.json`)).json(); } catch { return; }
+  const cambios = [];
+  for (const a of game.actors) {
+    const f = mapa[a.flags?.[ID]?.figura], d = a.flags?.["mr-direccion"] ?? {};
+    if (!f) continue;
+    const c = {};
+    if (f.moods && !Object.keys(d.moods ?? {}).length) c["flags.mr-direccion.moods"] = f.moods;
+    if (f.stature && d.stature === undefined) c["flags.mr-direccion.stature"] = f.stature;
+    if (Object.keys(c).length) cambios.push({ _id: a.id, ...c });
+  }
+  if (cambios.length) await Actor.updateDocuments(cambios);
+}
+
 /** Primeros planos: una baldosa por objeto delantero (mesas, barras, sillas…) a la altura de su base; las fichas toman la de sus pies
  *  (primer-plano.mjs), así quien está detrás queda tapado y quien está delante, encima. Los mundos importados antes de la 1.3.0 se
  *  ponen al día: fuera la baldosa única de la 1.2.0, la marca animada sube por encima de todo y las fichas ya puestas se reordenan. */
@@ -105,6 +122,6 @@ Hooks.once("ready", async () => {
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }) };
   if (!game.user.isGM) return;
-  if (importada()) { await primerosPlanos(); return ponerPortada(); }
+  if (importada()) { await primerosPlanos(); await animosActores(); return ponerPortada(); }
   await importar({ preguntar: !mundoVacio() });
 });

@@ -423,11 +423,23 @@ def actor(a, slug=None, nombre=None, figura=None):
                            "texture": {"src": A(f"actores/figuras/{figura}.webp"), "scaleX": 1, "scaleY": 1},
                            "width": 1, "height": 1, "disposition": 1 if pj else (-1 if a["carpeta"] in malos else 0), "ring": {"enabled": False}},
         "items": items, "effects": [], "folder": FOLD[("Actor", a["carpeta"])], "sort": 0, "ownership": {"default": 0},
-        "flags": {MOD: {"slug": slug, "figura": figura}, **({"mr-direccion": {"stature": ESTATURA[figura]}} if figura in ESTATURA else {})}}
+        "flags": {MOD: {"slug": slug, "figura": figura}, **({"mr-direccion": dir_flags(figura)} if dir_flags(figura) else {})}}
 
 
 # Estatura respecto a una persona para MR- Dirección (0.15+): el niño Hieronymus y el cazador espectral, de dos metros.
 ESTATURA = {"hieronymus": 0.55, "cazador": 1.15}
+
+
+def animos(figura):
+    """Variantes de ánimo (tools/animos.py) que ya existen en assets: {ánimo: ruta} para la bandera mr-direccion.moods."""
+    return {m: A(ruta_animo(figura, m)) for m in VARIANTES.get(figura, {}) if (R / "assets" / ruta_animo(figura, m)).exists()}
+
+
+def dir_flags(figura):
+    f = {}
+    if figura in ESTATURA: f["stature"] = ESTATURA[figura]
+    if animos(figura): f["moods"] = animos(figura)
+    return f
 
 
 def actores():
@@ -569,6 +581,7 @@ ETIQ_MUS = {"tema-reinado": "El Reinado del Terror", "paris-1789": "París, 1789
 
 
 from perspectiva import PERSPECTIVA  # noqa: E402
+from animos import VARIANTES, ruta as ruta_animo  # noqa: E402
 
 
 def escenario(img):
@@ -576,6 +589,10 @@ def escenario(img):
         return {"method": "none"}
     eye, k, a = PERSPECTIVA[img]
     return {"method": "manual", "eye": eye, "k": k, "anchors": [list(p) for p in a]}
+
+
+# Ánimo de escena: al mostrarla, las figuras con esa variante la toman (la toma de la Bastilla, el ataque del salón de baile).
+ANIMO_ESCENA = {"14-bastilla": "combate", "11-salon-baile": "combate"}
 
 
 def direccion():
@@ -619,7 +636,7 @@ def direccion():
             "music": ref(mus), "motifs": None, "cues": [cue(c) for c in cues], "ambient": None,
             "figures": [{"ref": {"uuid": f"Actor.{ACTOR_ID[f]}"}, "label": nombres[f].split(" (")[0]} for f in figs],
             "handouts": [{"ref": {"uuid": PAGINAS[f"ayuda:{n}"]}, "label": f"Ayuda {n} · {AYUDAS[n][0]}"} for n in ays],
-            "notes": "", "thumb": A(f"escenas/thumbs/{img}.webp"), "stage": escenario(img)})
+            "notes": "", "thumb": A(f"escenas/thumbs/{img}.webp"), "stage": escenario(img), "mood": ANIMO_ESCENA.get(img)})
     json.dump(pack, open(R / "content" / "direccion-es.json", "w"), ensure_ascii=False, indent=1)
     return pack
 
@@ -637,6 +654,7 @@ def main():
     (R / "_data").mkdir(exist_ok=True)
     json.dump([aventura], open(R / "_data" / "aventura.json", "w"), ensure_ascii=False)
     # para el script: los objetos de primer plano de cada escena (los mundos importados antes de la 1.2.0 los reciben al cargar)
+    json.dump({k: dir_flags(k) for k in VARIANTES.keys() | ESTATURA.keys() if dir_flags(k)}, open(R / "content" / "animos.json", "w"), ensure_ascii=False, indent=1)
     json.dump({f"e{i:02d}": PRIMER[e[0]] for i, e in enumerate(ESC) if e[0] in PRIMER}, open(R / "content" / "primer-plano-escenas.json", "w"), indent=1)
     pack = direccion()
     faltan = [e[7] for e in ESC if e[7] not in PAGINAS and e[7] not in TITULOS]
