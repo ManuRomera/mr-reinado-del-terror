@@ -33,8 +33,10 @@ sistema **CoC7** y con **MR- Dirección**.
 - **Las 8 ayudas de juego** y **los 11 planos del libro** como imágenes, enlazadas desde el texto; los planos también como escenas.
 - **28 escenas ilustradas** (lugares vacíos, para poner encima figuras de cuerpo entero) y **figuras propias** de cada personaje, con retrato y
   ficha redonda.
-- **Banda sonora de Mozart**, contemporáneo de la aventura: la Sinfonía n.º 40, los cuartetos K. 421 y «Disonancias», la obertura de
-  *Don Giovanni* y el Réquiem, en grabaciones libres; 9 ambientes y 16 efectos (la cuchilla, tambores, gentío amotinado, mosquetes, aullidos…).
+- **Banda sonora elegida escena a escena** por lo que se narra en ella: Mozart, contemporáneo de la aventura, en las escenas de época
+  (la Sinfonía n.º 40, el cuarteto K. 421, el Adagio de «Disonancias» para Zann, la obertura de *Don Giovanni* para el conde, el Réquiem
+  para la carreta, la guillotina y la prisión) y música de terror de Scott Buckley y Kevin MacLeod para el cementerio, las catacumbas, la
+  mansión, los gules y Azathoth; 9 ambientes y 16 efectos (la cuchilla, tambores, gentío amotinado, mosquetes, aullidos…).
 - **Fichas del Apéndice A como en el libro**: nombre, línea en cursiva, características, *Combate* y *Habilidades* con un ataque por línea.
 - **Primeros planos con profundidad**: mesas, carros, estatuas y muebles del frente de 23 escenas van recortados por encima de las fichas,
   así que quien pasa por detrás queda tapado y quien está delante, encima.

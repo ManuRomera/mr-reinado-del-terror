@@ -11,29 +11,49 @@ El texto del libro, sus ayudas de juego y sus planos se incluyen como herramient
 
 Adaptación a Foundry VTT, escenas, figuras, retratos, banner y código: Manuel Romera Chinchilla (MR-). Arte generado para este módulo.
 
-## Música — Wolfgang Amadeus Mozart (1756-1791)
+## Música de época — Wolfgang Amadeus Mozart (1756-1791)
 
-Las obras son de dominio público. Las grabaciones proceden de Wikimedia Commons, cada una con su licencia (dominio público, CC0,
-CC BY-SA 3.0 o EFF Open Audio License 1.0; las dos últimas obligan a citar la fuente y a compartir igual). Las grabaciones de Musopen
-son de dominio público. Cambios: los números breves del Réquiem se encadenan en suites, recorte del final, bucle con fundido circular,
-compresión suave y normalización de volumen.
+Para las escenas históricas y sociales. Las obras son de dominio público. Las grabaciones proceden de Wikimedia Commons, cada una con
+su licencia (dominio público, CC0, CC BY-SA 3.0 o EFF Open Audio License 1.0; las dos últimas obligan a citar la fuente y a compartir
+igual). Las grabaciones de Musopen son de dominio público. Cambios: los números del Réquiem se eligen y encadenan por escena, del
+cuarteto «Disonancias» solo suena el Adagio de la introducción, recorte del final, bucle con fundido circular, compresión suave y
+normalización de volumen.
 
 | Pista del módulo | Obra | Grabación y licencia |
 |---|---|---|
 | tema-reinado | Sinfonía n.º 40 en sol menor, K. 550: I. Molto allegro | [EEF OAL-1](https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_1._Molto_allegro.ogg) |
 | paris-1789 | Cuarteto de cuerda n.º 15 en re menor, K. 421: I. Allegro moderato | [Public domain](https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_I._Allegro_moderato_(Musopen_String_Quartet).flac) |
 | versalles | Sinfonía n.º 40, K. 550: III. Menuetto. Allegretto – Trio | [EEF OAL-1](https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_3._Menuetto,_Allegretto-Trio.ogg) |
+| jardines | Cuarteto K. 421: II. Andante | [Public domain](https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_II._Andante_(Musopen_String_Quartet).flac) |
 | fenalik | Don Giovanni, K. 527: obertura | [EEF OAL-1](https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Don_Giovanni_-_Overt%C3%BCre.ogg) |
-| paris-1794 | Cuarteto K. 421: IV. Allegro ma non troppo | [Public domain](https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_IV._Allegro_ma_non_troppo_-_Pi%C3%B9_allegro_(Musopen_String_Quartet).flac) |
-| el-comite | Cuarteto K. 421: II. Andante | [Public domain](https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_II._Andante_(Musopen_String_Quartet).flac) |
-| taberna | Cuarteto K. 421: III. Minuetto. Allegretto | [Public domain](https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_III._Minuetto_(Allegretto)_(Musopen_String_Quartet).flac) |
-| zann | Cuarteto «Disonancias», K. 465: I. Adagio – Allegro | [CC0](https://commons.wikimedia.org/wiki/File:Mozart;_String_Quartet_No._15_In_C_Major_%22Les_Dissonances%22_K465,_I._Adagio-Allegro.ogg) — Quatuor Mosaïques? |
-| catacumbas | Réquiem en re menor, K. 626: Introitus y Kyrie | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-01-Mozart_Requiem_Mass.ogg) |
-| guillotina | Réquiem, K. 626: Dies irae, Tuba mirum, Rex tremendae | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-02-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-03-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-04-Mozart_Requiem_Mass.ogg) |
-| cementerio | Réquiem, K. 626: Recordare, Confutatis, Lacrimosa | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-05-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-06-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-07-Mozart_Requiem_Mass.ogg) |
-| epilogo | Réquiem, K. 626: Domine Jesu, Hostias, Sanctus, Benedictus, Agnus Dei, Lux aeterna | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-08-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-09-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-10-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-11-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-12-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-13-Mozart_Requiem_Mass.ogg) |
-| motivo-investigacion | Sinfonía n.º 40, K. 550: II. Andante | [EEF OAL-1](https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_2._Andante.ogg) |
+| zann | Cuarteto «Disonancias», K. 465: I. Adagio (introducción) | [CC0](https://commons.wikimedia.org/wiki/File:Mozart;_String_Quartet_No._15_In_C_Major_%22Les_Dissonances%22_K465,_I._Adagio-Allegro.ogg) |
+| carreta | Réquiem en re menor, K. 626: Introitus y Kyrie | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-01-Mozart_Requiem_Mass.ogg) |
+| guillotina | Réquiem, K. 626: Dies irae, Rex tremendae, Confutatis | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-02-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-04-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-06-Mozart_Requiem_Mass.ogg) |
+| prision | Réquiem, K. 626: Lacrimosa | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-07-Mozart_Requiem_Mass.ogg) |
+| epilogo | Réquiem, K. 626: Agnus Dei, Lux aeterna | [CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-12-Mozart_Requiem_Mass.ogg)<br>[CC BY-SA 3.0](https://commons.wikimedia.org/wiki/File:PMLP02751-S002-13-Mozart_Requiem_Mass.ogg) |
 | motivo-persecucion | Sinfonía n.º 40, K. 550: IV. Allegro assai | [EEF OAL-1](https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_4._Allegro_assai.ogg) |
+
+## Música de terror — Biblioteca Sonora MR
+
+Para el miedo, el misterio y los Mitos. Licencia Creative Commons Atribución 4.0 (CC BY 4.0): se puede usar y modificar citando al
+autor. Cambio: solo se iguala el volumen al del resto de la banda sonora.
+
+| Pista del módulo | Obra | Autor y licencia |
+|---|---|---|
+| cementerio | «Ossuary 1 - A Beginning» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%201%20-%20A%20Beginning.mp3) |
+| catacumbas | «Katabasis I» | Scott Buckley (scottbuckley.com.au), [CC-BY 4.0](https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_I.mp3) |
+| osario-1794 | «Penumbra» | Scott Buckley (scottbuckley.com.au), [CC-BY 4.0](https://www.scottbuckley.com.au/library/wp-content/uploads/2025/07/Penumbra.mp3) |
+| gules | «Gathering Darkness» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3) |
+| poissy | «Ossuary 6 - Air» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3) |
+| mansion | «This House» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/This%20House.mp3) |
+| danza-muerte | «Classic Horror 3» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Classic%20Horror%203.mp3) |
+| sotano | «Halls of the Undead» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Halls%20of%20the%20Undead.mp3) |
+| bosque | «Katabasis II» | Scott Buckley (scottbuckley.com.au), [CC-BY 4.0](https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_II.mp3) |
+| taberna | «Folk Round» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Folk%20Round.mp3) |
+| el-comite | «Darkest Child» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3) |
+| feydeau | «Sad Trio» | Kevin MacLeod (incompetech.com), [CC-BY 4.0](https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sad%20Trio.mp3) |
+| azathoth | «Eyes in the Void» | Scott Buckley (scottbuckley.com.au), [CC-BY 4.0](https://www.scottbuckley.com.au/library/wp-content/uploads/2025/06/EyesInTheVoid.mp3) |
+| motivo-investigacion | «Unraveling» | Scott Buckley (scottbuckley.com.au), [CC-BY 4.0](https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3) |
 
 ## Efectos y ambientes — Freesound.org, CC0 (dominio público)
 

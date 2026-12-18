@@ -1,5 +1,17 @@
 # Cambios
 
+## 1.5.0 — 18 de diciembre de 2026
+
+- **Música nueva, escena a escena:** cada escena suena ahora con lo que en ella se narra. Mozart se queda donde la escena es de época
+  (las calles de 1789, Versalles, el comedor del conde, la carreta, la guillotina, la prisión) pero solo con el tramo que lleva la
+  emoción: del cuarteto «Disonancias» suena solo su Adagio inquietante para Zann (el Allegro, alegre, desaparece) y el Réquiem se
+  reparte por escenas (Introitus para la carreta, Dies irae y Confutatis para la guillotina, Lacrimosa para la prisión, Agnus Dei y Lux
+  aeterna para el epílogo). El miedo, el misterio y los Mitos pasan a música de terror de Scott Buckley y Kevin MacLeod (CC BY 4.0): el
+  cementerio de los Inocentes, las catacumbas, Poissy, la mansión, el sótano, la danza de la muerte, el bosque, el banquete de los gules
+  y el trono de Azathoth. La taberna de los sansculottes suena a fiesta popular y el Comité, a amenaza fría.
+- **Motivos de MR- Dirección más acertados:** Investigación, Los Mitos, Muerte y duelo e Intriga cambian de pista.
+- Los mundos ya creados ponen al día sus listas de música solos al cargar; lo que haya añadido el máster se queda.
+
 ## 1.4.2 — 18 de diciembre de 2026
 
 - **Más ánimos animados de Thierry Renault:** investigación (repasa el papel que tiene en las manos, frunce el ceño, lo acerca) y herido (se sujeta el costado, jadea y se tambalea), generados con IA como los de combate y asustado. Los mundos ya creados toman los vídeos solos al cargar; lo que haya cambiado el máster no se toca.

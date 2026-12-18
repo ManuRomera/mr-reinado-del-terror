@@ -62,6 +62,29 @@ async function primerosPlanos() {
   }
 }
 
+/** Listas de música de mundos importados antes de la 1.5.0: se ponen al día con las del compendio (pistas nuevas, nombres nuevos,
+ *  fuera las retiradas). Solo toca los sonidos del módulo; lo que haya añadido el máster se queda. */
+async function musicaNueva() {
+  const lista = (slug) => game.playlists.find((p) => p.flags?.[ID]?.slug === slug);
+  if (!lista("musica") || lista("musica").sounds.some((s) => s.flags?.[ID]?.slug === "azathoth")) return;
+  const [adv] = await game.packs.get(PACK).getDocuments();
+  for (const src of adv.playlists) {
+    const pl = lista(src.flags?.[ID]?.slug);
+    if (!pl) continue;
+    const nuevos = new Map(src.sounds.map((s) => [s.flags[ID].slug, s]));
+    const fuera = pl.sounds.filter((s) => s.flags?.[ID]?.slug && !nuevos.has(s.flags[ID].slug)).map((s) => s.id);
+    const cambiar = [], crear = [];
+    for (const [slug, s] of nuevos) {
+      const ya = pl.sounds.find((x) => x.flags?.[ID]?.slug === slug);
+      if (!ya) crear.push(s.toObject?.() ?? s);
+      else if (ya.path !== s.path || ya.name !== s.name) cambiar.push({ _id: ya.id, path: s.path, name: s.name });
+    }
+    if (fuera.length) await pl.deleteEmbeddedDocuments("PlaylistSound", fuera);
+    if (cambiar.length) await pl.updateEmbeddedDocuments("PlaylistSound", cambiar);
+    if (crear.length) await pl.createEmbeddedDocuments("PlaylistSound", crear, { keepId: true });
+  }
+}
+
 Hooks.once("init", () => {
   registrarPrimerPlano();
   game.settings.register(ID, "piel", {
@@ -136,6 +159,6 @@ Hooks.once("ready", async () => {
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }) };
   if (!game.user.isGM) return;
-  if (importada()) { await primerosPlanos(); await animosActores(); return ponerPortada(); }
+  if (importada()) { await primerosPlanos(); await animosActores(); await musicaNueva().catch((e) => console.warn(`${ID} | listas de música:`, e)); return ponerPortada(); }
   await importar({ preguntar: !mundoVacio() });
 });

@@ -213,7 +213,7 @@ def diario(clave, nombre, paginas, orden):
 
 def guia():
     musica = "".join(f"<li><i>{m['titulo']}</i> — " + "; ".join(f"{html.escape(f['interpretes'] or 'intérprete sin acreditar')}, {f['licencia']} "
-                                                                  f"(<a href=\"{f['url']}\">Wikimedia Commons</a>)" for f in m["fuentes"][:1]) + "</li>"
+                                                                  f"(<a href=\"{f['url']}\">{'Wikimedia Commons' if 'wikimedia' in f['url'] else 'fuente'}</a>)" for f in m["fuentes"][:1]) + "</li>"
                      for m in CREDITOS["musica"])
     fs = "".join(f"<li>{html.escape(f['titulo'])} — {html.escape(f['autor'])} (freesound.org/s/{f['id']}, CC0)</li>" for f in CREDITOS["freesound"])
     j = fid("diario:guia")
@@ -246,8 +246,9 @@ antes de empezar.</li></ul>""", 1),
 <i>La llamada de Cthulhu</i> 7.ª edición, publicada por Chaosium Inc. y en español por Edge Studio (2021). Call of Cthulhu es una marca registrada
 de Chaosium Inc. Este módulo es para quien tenga el libro.</p>
 <p>Adaptación a Foundry, escenas, retratos y figuras: Manuel Romera Chinchilla (MR-).</p>
-<h2>Música</h2><p>Wolfgang Amadeus Mozart (1756-1791), grabaciones libres de Wikimedia Commons (dominio público, CC0, CC BY-SA 3.0 y
-EFF Open Audio License); las licencias con atribución obligan a citar la fuente:</p><ul>{musica}</ul>
+<h2>Música</h2><p>En las escenas de época, Wolfgang Amadeus Mozart (1756-1791), grabaciones libres de Wikimedia Commons (dominio público,
+CC0, CC BY-SA 3.0 y EFF Open Audio License); en las de miedo, misterio y Mitos, Scott Buckley y Kevin MacLeod (CC BY 4.0). Las licencias
+con atribución obligan a citar la fuente:</p><ul>{musica}</ul>
 <h2>Efectos y ambientes</h2><p>Freesound.org, dominio público (CC0):</p><ul>{fs}</ul>""", 2)]
     return diario("guia", "00 · Cómo usar este módulo", ps, 0)
 
@@ -479,51 +480,51 @@ ESC = [
     ("00-portada", "París, 1789-1794", "Introducción", "tema-reinado", ["amb-campanas"], [], [], "Introducción"),
     ("01-plaza-revolucion", "Prólogo de 1794: la plaza de la Revolución", P1, "guillotina",
      ["amb-gentio-motin", "sfx-tambores", "sfx-guillotina", "sfx-vitores"], ["revolucionario", "pueblo-llano"], [], "Introducción para los jugadores: prólogo de 1794"),
-    ("15-cuartel", "El cuartel de la guardia", P1, "taberna", ["amb-fuego", "sfx-tambores", "sfx-pasos"], ["malon", "soldado"], [], "Escena inicial: el cementerio"),
+    ("15-cuartel", "El cuartel de la guardia", P1, "paris-1789", ["amb-fuego", "sfx-tambores", "sfx-pasos"], ["malon", "soldado"], [], "Escena inicial: el cementerio"),
     ("02-cementerio", "El cementerio de los Inocentes", P1, "cementerio", ["amb-viento", "sfx-pasos", "sfx-cadenas", "sfx-caballos"],
      ["malon", "rigault", "guillaume"], [], "Escena inicial: el cementerio"),
     ("03-catacumbas", "Las catacumbas", P1, "catacumbas", ["amb-goteo", "sfx-ratas", "sfx-grunido", "sfx-pasos"], ["guillaume", "rigault"], [],
      "¿Qué es el tercer estado?"),
-    ("04-calle-panaderia", "Las calles de París: la panadería", P1, "paris-1789", ["amb-gentio-motin", "sfx-caballos", "sfx-golpes-puerta"],
+    ("04-calle-panaderia", "Las calles de París: la panadería", P1, "tema-reinado", ["amb-gentio-motin", "sfx-caballos", "sfx-golpes-puerta"],
      ["pueblo-llano", "soldado"], [3, 4], "¿Qué es el tercer estado?"),
     ("05-imprenta", "La imprenta de Raymond", P1, "motivo-investigacion", ["sfx-puerta", "sfx-pasos", "sfx-ratas"], [], [3], "Asesinato en la imprenta"),
     ("06-versalles-galeria", "Versalles: la galería de los Espejos", P1, "versalles", ["sfx-pasos", "sfx-violin"],
      ["luis-xvi", "maria-antonieta", "benoit", "melodie", "aristocrata"], [], "Versalles en 1789"),
-    ("07-versalles-jardines", "Versalles: los jardines", P1, "versalles", ["amb-viento", "sfx-caballos"], ["melodie", "aristocrata", "lacayo"], [],
+    ("07-versalles-jardines", "Versalles: los jardines", P1, "jardines", ["amb-viento", "sfx-caballos"], ["melodie", "aristocrata", "lacayo"], [],
      "Rumores entre la aristocracia"),
-    ("08-poissy", "Poissy", P1, "paris-1789", ["amb-campanas", "sfx-caballos"], ["pueblo-llano"], [], "Poissy"),
-    ("09-mansion-exterior", "La mansión del conde Fenalik", P1, "fenalik", ["amb-viento", "amb-carruaje", "sfx-aullido", "sfx-puerta"],
+    ("08-poissy", "Poissy", P1, "poissy", ["amb-campanas", "sfx-caballos"], ["pueblo-llano"], [], "Poissy"),
+    ("09-mansion-exterior", "La mansión del conde Fenalik", P1, "mansion", ["amb-viento", "amb-carruaje", "sfx-aullido", "sfx-puerta"],
      ["lacayo", "fenalik"], [], "La mansión"),
     ("10-comedor-fenalik", "La velada de los horrores: el comedor", P1, "fenalik", ["amb-fuego", "sfx-violin", "sfx-cristal"],
      ["fenalik", "celine", "zann", "lacayo", "aristocrata"], [], "La velada de los horrores"),
-    ("11-salon-baile", "La danza de la muerte: el salón de baile", P1, "taberna", ["sfx-violin", "sfx-cristal", "sfx-espadas"],
+    ("11-salon-baile", "La danza de la muerte: el salón de baile", P1, "danza-muerte", ["sfx-violin", "sfx-cristal", "sfx-espadas"],
      ["fenalik", "protovampiro", "aristocrata"], [], "El plan de ataque"),
-    ("12-sotano-fenalik", "El sótano de Fenalik", P1, "cementerio", ["amb-goteo", "sfx-cadenas", "sfx-latido"], ["fenalik", "protovampiro"], [],
+    ("12-sotano-fenalik", "El sótano de Fenalik", P1, "sotano", ["amb-goteo", "sfx-cadenas", "sfx-latido"], ["fenalik", "protovampiro"], [],
      "El plan de ataque"),
-    ("13-bosque-saint-germain", "El bosque de Saint-Germain", P1, "motivo-persecucion", ["amb-viento", "sfx-aullido", "sfx-caballos", "sfx-mosquete"],
+    ("13-bosque-saint-germain", "El bosque de Saint-Germain", P1, "bosque", ["amb-viento", "sfx-aullido", "sfx-caballos", "sfx-mosquete"],
      ["soldado", "fenalik"], [], "El plan de ataque"),
-    ("14-bastilla", "La toma de la Bastilla", INT, "guillotina", ["amb-gentio-motin", "sfx-mosquete", "sfx-tambores", "sfx-vitores"],
+    ("14-bastilla", "La toma de la Bastilla", INT, "motivo-persecucion", ["amb-gentio-motin", "sfx-mosquete", "sfx-tambores", "sfx-vitores"],
      ["pueblo-llano", "soldado", "revolucionario"], [8], "La Revolución"),
     ("16-taberna", "Una taberna de los sansculottes", P2, "taberna", ["amb-taberna", "sfx-vitores", "sfx-golpes-puerta"],
      ["revolucionario", "heron", "policia-secreta"], [7], "París durante los días del Terror"),
-    ("20-corredor-craneos", "Las catacumbas en 1794: el corredor de los cráneos", P2, "catacumbas", ["amb-goteo", "sfx-pasos", "sfx-latido"],
+    ("20-corredor-craneos", "Las catacumbas en 1794: el corredor de los cráneos", P2, "osario-1794", ["amb-goteo", "sfx-pasos", "sfx-latido"],
      ["rigault-1794", "guillotinado"], [], "Escena inicial: junio de 1794"),
-    ("19-banquete-gules", "El banquete de los gules", P2, "catacumbas", ["amb-goteo", "sfx-grunido", "sfx-ratas"],
+    ("19-banquete-gules", "El banquete de los gules", P2, "gules", ["amb-goteo", "sfx-grunido", "sfx-ratas"],
      ["guillaume", "gul-banquete", "guillotinado"], [], "Entrevista con el gul"),
     ("17-comite", "El Comité de Salvación Pública", P2, "el-comite", ["sfx-pasos", "sfx-puerta"], ["robespierre", "policia-secreta"], [],
      "Ley y orden durante la Revolución"),
-    ("23-prision", "La prisión", P2, "cementerio", ["sfx-cadenas", "sfx-puerta", "sfx-pasos"], ["malon", "benoit", "policia-secreta"], [1, 2],
+    ("23-prision", "La prisión", P2, "prision", ["sfx-cadenas", "sfx-puerta", "sfx-pasos"], ["malon", "benoit", "policia-secreta"], [1, 2],
      "Ley y orden durante la Revolución"),
     ("18-consulta-rigault", "Las habitaciones del ciudadano Rigault", P2, "motivo-investigacion", ["sfx-puerta", "sfx-latido", "sfx-pasos"],
      ["rigault-1794", "criado"], [5], "Tras la pista de Rigault"),
     ("21-atico-zann", "El ático de Zann", P2, "zann", ["sfx-violin", "amb-viento"], ["zann", "celine", "hieronymus"], [], "En busca de Dietrich Zann"),
-    ("22-teatro-feydeau", "El teatro Feydeau", P2, "paris-1794", ["sfx-violin", "sfx-vitores"], ["zann", "moreau", "bossat"], [],
+    ("22-teatro-feydeau", "El teatro Feydeau", P2, "feydeau", ["sfx-violin", "sfx-vitores"], ["zann", "moreau", "bossat"], [],
      "La locura de Dietrich Zann"),
-    ("25-carreta", "La carreta de los condenados", P2, "guillotina", ["amb-gentio-motin", "amb-carruaje", "sfx-tambores"], ["revolucionario", "zann"], [],
+    ("25-carreta", "La carreta de los condenados", P2, "carreta", ["amb-gentio-motin", "amb-carruaje", "sfx-tambores"], ["revolucionario", "zann"], [],
      "La guillotina"),
     ("01-plaza-revolucion", "La guillotina", P2, "guillotina", ["amb-gentio-motin", "sfx-tambores", "sfx-guillotina", "sfx-vitores"],
      ["rigault-1794", "robespierre", "zann"], [], "La guillotina"),
-    ("24-trono-azathoth", "El trono de Azathoth", P2, "zann", ["sfx-violin", "sfx-latido", "amb-viento"], ["cazador"], [], "La Música del Más Allá"),
+    ("24-trono-azathoth", "El trono de Azathoth", P2, "azathoth", ["sfx-violin", "sfx-latido", "amb-viento"], ["cazador"], [], "La Música del Más Allá"),
     ("00-portada", "Epílogo", P2, "epilogo", ["amb-campanas", "amb-lluvia"], [], [], "Conclusión"),
 ]
 
@@ -580,10 +581,12 @@ ETIQ = {"gentio-motin": "Gentío amotinado", "fuego": "Fuego en la chimenea", "g
         "tambores": "Redoble de tambor", "mosquete": "Mosquete", "espadas": "Espadas", "aullido": "Aullido", "grunido": "Gruñido", "puerta": "Puerta pesada",
         "cadenas": "Cadenas", "ratas": "Ratas", "vitores": "Vítores", "pasos": "Pasos en la piedra", "caballos": "Caballos", "violin": "Violín",
         "latido": "Latido", "golpes-puerta": "Llaman a la puerta", "cristal": "Cristales rotos"}
-ETIQ_MUS = {"tema-reinado": "El Reinado del Terror", "paris-1789": "París, 1789", "versalles": "Versalles", "fenalik": "El conde Fenalik",
-            "paris-1794": "París, 1794", "el-comite": "El Comité", "taberna": "La taberna", "zann": "La Música del Más Allá", "catacumbas": "Las catacumbas",
-            "guillotina": "La guillotina", "cementerio": "El cementerio", "epilogo": "Epílogo", "motivo-investigacion": "investigación",
-            "motivo-persecucion": "persecución"}
+ETIQ_MUS = {"tema-reinado": "El Reinado del Terror", "paris-1789": "París, 1789", "versalles": "Versalles", "jardines": "Los jardines",
+            "fenalik": "El conde Fenalik", "zann": "Dietrich Zann", "carreta": "La carreta", "guillotina": "La guillotina", "prision": "La prisión",
+            "epilogo": "Epílogo", "cementerio": "El cementerio", "catacumbas": "Las catacumbas", "osario-1794": "El osario", "gules": "Los gules",
+            "poissy": "Poissy", "mansion": "La mansión", "danza-muerte": "La danza de la muerte", "sotano": "El sótano", "bosque": "El bosque",
+            "taberna": "La taberna", "el-comite": "El Comité", "feydeau": "El teatro Feydeau", "azathoth": "La Música del Más Allá",
+            "motivo-investigacion": "investigación", "motivo-persecucion": "persecución"}
 
 
 from perspectiva import PERSPECTIVA  # noqa: E402
@@ -605,7 +608,7 @@ def direccion():
     ref = lambda k: {"flag": [MOD, "slug", k]}
     cue = lambda k: {"label": ETIQ[k.split("-", 1)[1]], "icon": ICONO[k.split("-", 1)[1]], "sound": ref(k)}
     motivos = [("investigacion", "Investigación", "magnifying-glass", "motivo-investigacion"), ("persecucion", "Persecución", "person-running", "motivo-persecucion"),
-               ("terror", "El Terror", "skull", "guillotina"), ("mitos", "Los Mitos", "eye", "zann"), ("muerte", "Muerte y duelo", "cross", "cementerio"),
+               ("terror", "El Terror", "skull", "guillotina"), ("mitos", "Los Mitos", "eye", "azathoth"), ("muerte", "Muerte y duelo", "cross", "prision"),
                ("intriga", "Intriga", "mask", "el-comite")]
     pack = {"schema": 1, "id": MOD, "title": TITULO, "version": VERSION, "author": "Manuel Romera Chinchilla", "license": "Texto y planos © Chaosium / Edge; arte, música y código según NOTICE.md",
             "settings": {"fade": 3.5,

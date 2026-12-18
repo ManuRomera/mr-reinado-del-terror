@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Banda sonora de MR- El Reinado del Terror: Mozart en grabaciones libres de Wikimedia Commons (Musopen y otras; dominio
-público, CC0, CC BY-SA y EFF Open Audio License, ver content/creditos-audio.json y NOTICE.md) y efectos CC0 de Freesound.
+público, CC0, CC BY-SA y EFF Open Audio License) para las escenas de época, música de terror de la Biblioteca Sonora MR
+(Scott Buckley y Kevin MacLeod, CC BY 4.0) para el miedo y los Mitos, ver content/creditos-audio.json y NOTICE.md, y
+efectos CC0 de Freesound.
 Obras completas (nunca bucles cortos): los números breves del Réquiem se encadenan en suites; se quita la cola, se cierra el
 bucle con fundido circular y se normaliza a -26 LUFS. Las de más de 10 min se acortan (Foundry solo carga en búfer ≤10 min).
 Fuentes en «Trabajo REINADO/audio-fuentes» (mozart/*, mozart/fuentes.json, freesound/*).
@@ -19,23 +21,37 @@ MAX = 570  # s
 S40 = "Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_"
 K421 = "Mozart_-_String_Quartet_No._15_in_D_minor_K421_-_"
 REQ = lambda *n: [f"PMLP02751-S002-{i:02d}-Mozart_Requiem_Mass.ogg" for i in n]
-# clave -> (archivos que se encadenan, título de la obra)
+BIB = Path("/Volumes/Datos_Dock/Trigkey NAS/Compartido/Biblioteca_Sonora_MR")
+B = lambda ruta: [f"bib:{ruta}"]   # pista de la Biblioteca Sonora MR (ya es bucle; solo se iguala el volumen)
+# clave -> (archivos que se encadenan, título, [segundos inicio, fin] del tramo que lleva la emoción o None)
+# Época (Mozart) donde la escena es histórica o social; música de terror donde la escena es miedo, misterio o los Mitos.
 MUSICA = {
-    "tema-reinado": ([S40 + "1._Molto_allegro.ogg"], "Sinfonía n.º 40 en sol menor, K. 550: I. Molto allegro"),
-    "paris-1789": ([K421 + "I._Allegro_moderato_Musopen_String_Quartet_.flac"], "Cuarteto de cuerda n.º 15 en re menor, K. 421: I. Allegro moderato"),
-    "versalles": ([S40 + "3._Menuetto_Allegretto-Trio.ogg"], "Sinfonía n.º 40, K. 550: III. Menuetto. Allegretto – Trio"),
-    "fenalik": (["Wolfgang_Amadeus_Mozart_-_Don_Giovanni_-_Overtüre.ogg"], "Don Giovanni, K. 527: obertura"),
-    "paris-1794": ([K421 + "IV._Allegro_ma_non_troppo_-_Più_allegro_Musopen_String_Quartet_.flac"], "Cuarteto K. 421: IV. Allegro ma non troppo"),
-    "el-comite": ([K421 + "II._Andante_Musopen_String_Quartet_.flac"], "Cuarteto K. 421: II. Andante"),
-    "taberna": ([K421 + "III._Minuetto_Allegretto_Musopen_String_Quartet_.flac"], "Cuarteto K. 421: III. Minuetto. Allegretto"),
-    "zann": (["Mozart_String_Quartet_No._15_In_C_Major_Les_Dissonances_K465_I._Adagio-Allegro.ogg"], "Cuarteto «Disonancias», K. 465: I. Adagio – Allegro"),
-    "catacumbas": (REQ(1), "Réquiem en re menor, K. 626: Introitus y Kyrie"),
-    "guillotina": (REQ(2, 3, 4), "Réquiem, K. 626: Dies irae, Tuba mirum, Rex tremendae"),
-    "cementerio": (REQ(5, 6, 7), "Réquiem, K. 626: Recordare, Confutatis, Lacrimosa"),
-    "epilogo": (REQ(8, 9, 10, 11, 12, 13), "Réquiem, K. 626: Domine Jesu, Hostias, Sanctus, Benedictus, Agnus Dei, Lux aeterna"),
+    "tema-reinado": ([S40 + "1._Molto_allegro.ogg"], "Sinfonía n.º 40 en sol menor, K. 550: I. Molto allegro", None),
+    "paris-1789": ([K421 + "I._Allegro_moderato_Musopen_String_Quartet_.flac"], "Cuarteto de cuerda n.º 15 en re menor, K. 421: I. Allegro moderato", None),
+    "versalles": ([S40 + "3._Menuetto_Allegretto-Trio.ogg"], "Sinfonía n.º 40, K. 550: III. Menuetto. Allegretto – Trio", None),
+    "jardines": ([K421 + "II._Andante_Musopen_String_Quartet_.flac"], "Cuarteto K. 421: II. Andante", None),
+    "fenalik": (["Wolfgang_Amadeus_Mozart_-_Don_Giovanni_-_Overtüre.ogg"], "Don Giovanni, K. 527: obertura", None),
+    "zann": (["Mozart_String_Quartet_No._15_In_C_Major_Les_Dissonances_K465_I._Adagio-Allegro.ogg"], "Cuarteto «Disonancias», K. 465: I. Adagio (introducción)", (0, 99.5)),
+    "carreta": (REQ(1), "Réquiem en re menor, K. 626: Introitus y Kyrie", None),
+    "guillotina": (REQ(2, 4, 6), "Réquiem, K. 626: Dies irae, Rex tremendae, Confutatis", None),
+    "prision": (REQ(7), "Réquiem, K. 626: Lacrimosa", None),
+    "epilogo": (REQ(12, 13), "Réquiem, K. 626: Agnus Dei, Lux aeterna", None),
+    "cementerio": (B("Musica/terror-gotico/misterio/ossuary-1-a-beginning.ogg"), "Ossuary 1 - A Beginning", None),
+    "catacumbas": (B("Musica/terror-gotico/miedo/katabasis-i.ogg"), "Katabasis I", None),
+    "osario-1794": (B("Musica/terror-gotico/misterio/penumbra.ogg"), "Penumbra", None),
+    "gules": (B("Musica/actual/miedo/gathering-darkness.ogg"), "Gathering Darkness", None),
+    "poissy": (B("Musica/terror-gotico/investigacion/ossuary-6-air.ogg"), "Ossuary 6 - Air", None),
+    "mansion": (B("Musica/terror-gotico/tension/this-house.ogg"), "This House", None),
+    "danza-muerte": (B("Musica/terror-gotico/batalla/classic-horror-3.ogg"), "Classic Horror 3", None),
+    "sotano": (B("Musica/terror-gotico/miedo/halls-of-the-undead.ogg"), "Halls of the Undead", None),
+    "bosque": (B("Musica/terror-gotico/tension/katabasis-ii.ogg"), "Katabasis II", None),
+    "taberna": (B("Musica/medieval/humor/folk-round.ogg"), "Folk Round", None),
+    "el-comite": (B("Musica/actual/tension/darkest-child.ogg"), "Darkest Child", None),
+    "feydeau": (B("Musica/medieval/anoranza/sad-trio.ogg"), "Sad Trio", None),
+    "azathoth": (B("Musica/terror-gotico/miedo/eyes-in-the-void.ogg"), "Eyes in the Void", None),
     # motivos (MR- Dirección)
-    "motivo-investigacion": ([S40 + "2._Andante.ogg"], "Sinfonía n.º 40, K. 550: II. Andante"),
-    "motivo-persecucion": ([S40 + "4._Allegro_assai.ogg"], "Sinfonía n.º 40, K. 550: IV. Allegro assai"),
+    "motivo-investigacion": (B("Musica/terror-gotico/investigacion/unraveling.ogg"), "Unraveling", None),
+    "motivo-persecucion": ([S40 + "4._Allegro_assai.ogg"], "Sinfonía n.º 40, K. 550: IV. Allegro assai", None),
 }
 # Ambientes en bucle (Freesound CC0): clave -> archivo
 AMBIENTES = {"gentio-motin": "gentio-motin.mp3", "fuego": "fuego.mp3", "goteo": "goteo.mp3", "viento": "viento.mp3",
@@ -86,7 +102,12 @@ def escribe(x, destino, lufs, br, filtro=CINTA):
 
 
 def musica(clave):
-    x = np.concatenate([sin_cola(lee(SRC / "mozart" / f)) for f in MUSICA[clave][0]])
+    fuentes, _t, tramo = MUSICA[clave]
+    if fuentes[0].startswith("bib:"):                 # ya es un bucle cerrado: solo volumen y formato del módulo
+        return escribe(lee(BIB / fuentes[0][4:]), OUT / "musica" / f"{clave}.ogg", -26, "112k", "anull")
+    x = np.concatenate([sin_cola(lee(SRC / "mozart" / f)) for f in fuentes])
+    if tramo:                                         # tramo corto: entero, cerrado con un fundido circular
+        return escribe(bucle(x[int(tramo[0] * SR): int(tramo[1] * SR)], 3.0), OUT / "musica" / f"{clave}.ogg", -26, "112k")
     x = x[: len(x) - int(4 * SR)]                     # fuera el final con ritardando
     n = int(3 * SR)
     fin = int((MAX - 45) * 100) if len(x) / SR > MAX else None   # cerrar antes de los 10 min
@@ -117,8 +138,10 @@ def creditos():
         p = ln.split(" ", 3)
         if len(p) >= 3: fs[p[0]] = (p[1].split("_")[0], p[2].replace("%20", " "), p[3] if len(p) > 3 else "")
     fu = {x["archivo"]: x for x in json.load(open(SRC / "mozart" / "fuentes.json"))}
-    out = {"musica": [{"clave": k, "titulo": v[1], "fuentes": [{"url": fu[f]["url"], "licencia": fu[f]["licencia"], "interpretes": fu[f]["artista"]}
-                                                              for f in v[0]]} for k, v in MUSICA.items()], "freesound": []}
+    bib = {p["ruta"]: p for p in json.load(open(BIB / "catalogo.json"))["pistas"]}
+    fuente = lambda f: ({"url": bib[f[4:]]["origen"], "licencia": bib[f[4:]]["licencia"], "interpretes": bib[f[4:]]["autor"]} if f.startswith("bib:")
+                        else {"url": fu[f]["url"], "licencia": fu[f]["licencia"], "interpretes": fu[f]["artista"]})
+    out = {"musica": [{"clave": k, "titulo": v[1], "fuentes": [fuente(f) for f in v[0]]} for k, v in MUSICA.items()], "freesound": []}
     for k, f in {**AMBIENTES, **EFECTOS}.items():
         base = Path(f).stem
         if base in fs: out["freesound"].append({"clave": k, "id": fs[base][0], "autor": fs[base][1], "titulo": fs[base][2]})

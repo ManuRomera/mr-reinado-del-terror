@@ -34,6 +34,17 @@
    ]
   },
   {
+   "clave": "jardines",
+   "titulo": "Cuarteto K. 421: II. Andante",
+   "fuentes": [
+    {
+     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_II._Andante_(Musopen_String_Quartet).flac",
+     "licencia": "Public domain",
+     "interpretes": "Wolfgang Amadeus Mozart"
+    }
+   ]
+  },
+  {
    "clave": "fenalik",
    "titulo": "Don Giovanni, K. 527: obertura",
    "fuentes": [
@@ -45,41 +56,8 @@
    ]
   },
   {
-   "clave": "paris-1794",
-   "titulo": "Cuarteto K. 421: IV. Allegro ma non troppo",
-   "fuentes": [
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_IV._Allegro_ma_non_troppo_-_Pi%C3%B9_allegro_(Musopen_String_Quartet).flac",
-     "licencia": "Public domain",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    }
-   ]
-  },
-  {
-   "clave": "el-comite",
-   "titulo": "Cuarteto K. 421: II. Andante",
-   "fuentes": [
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_II._Andante_(Musopen_String_Quartet).flac",
-     "licencia": "Public domain",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    }
-   ]
-  },
-  {
-   "clave": "taberna",
-   "titulo": "Cuarteto K. 421: III. Minuetto. Allegretto",
-   "fuentes": [
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:Mozart_-_String_Quartet_No._15_in_D_minor,_K421_-_III._Minuetto_(Allegretto)_(Musopen_String_Quartet).flac",
-     "licencia": "Public domain",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    }
-   ]
-  },
-  {
    "clave": "zann",
-   "titulo": "Cuarteto «Disonancias», K. 465: I. Adagio – Allegro",
+   "titulo": "Cuarteto «Disonancias», K. 465: I. Adagio (introducción)",
    "fuentes": [
     {
      "url": "https://commons.wikimedia.org/wiki/File:Mozart;_String_Quartet_No._15_In_C_Major_%22Les_Dissonances%22_K465,_I._Adagio-Allegro.ogg",
@@ -89,7 +67,7 @@
    ]
   },
   {
-   "clave": "catacumbas",
+   "clave": "carreta",
    "titulo": "Réquiem en re menor, K. 626: Introitus y Kyrie",
    "fuentes": [
     {
@@ -101,7 +79,7 @@
   },
   {
    "clave": "guillotina",
-   "titulo": "Réquiem, K. 626: Dies irae, Tuba mirum, Rex tremendae",
+   "titulo": "Réquiem, K. 626: Dies irae, Rex tremendae, Confutatis",
    "fuentes": [
     {
      "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-02-Mozart_Requiem_Mass.ogg",
@@ -109,23 +87,7 @@
      "interpretes": "Wolfgang Amadeus Mozart"
     },
     {
-     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-03-Mozart_Requiem_Mass.ogg",
-     "licencia": "CC BY-SA 3.0",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    },
-    {
      "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-04-Mozart_Requiem_Mass.ogg",
-     "licencia": "CC BY-SA 3.0",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    }
-   ]
-  },
-  {
-   "clave": "cementerio",
-   "titulo": "Réquiem, K. 626: Recordare, Confutatis, Lacrimosa",
-   "fuentes": [
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-05-Mozart_Requiem_Mass.ogg",
      "licencia": "CC BY-SA 3.0",
      "interpretes": "Wolfgang Amadeus Mozart"
     },
@@ -133,7 +95,13 @@
      "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-06-Mozart_Requiem_Mass.ogg",
      "licencia": "CC BY-SA 3.0",
      "interpretes": "Wolfgang Amadeus Mozart"
-    },
+    }
+   ]
+  },
+  {
+   "clave": "prision",
+   "titulo": "Réquiem, K. 626: Lacrimosa",
+   "fuentes": [
     {
      "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-07-Mozart_Requiem_Mass.ogg",
      "licencia": "CC BY-SA 3.0",
@@ -143,28 +111,8 @@
   },
   {
    "clave": "epilogo",
-   "titulo": "Réquiem, K. 626: Domine Jesu, Hostias, Sanctus, Benedictus, Agnus Dei, Lux aeterna",
+   "titulo": "Réquiem, K. 626: Agnus Dei, Lux aeterna",
    "fuentes": [
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-08-Mozart_Requiem_Mass.ogg",
-     "licencia": "CC BY-SA 3.0",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    },
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-09-Mozart_Requiem_Mass.ogg",
-     "licencia": "CC BY-SA 3.0",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    },
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-10-Mozart_Requiem_Mass.ogg",
-     "licencia": "CC BY-SA 3.0",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    },
-    {
-     "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-11-Mozart_Requiem_Mass.ogg",
-     "licencia": "CC BY-SA 3.0",
-     "interpretes": "Wolfgang Amadeus Mozart"
-    },
     {
      "url": "https://commons.wikimedia.org/wiki/File:PMLP02751-S002-12-Mozart_Requiem_Mass.ogg",
      "licencia": "CC BY-SA 3.0",
@@ -178,13 +126,156 @@
    ]
   },
   {
-   "clave": "motivo-investigacion",
-   "titulo": "Sinfonía n.º 40, K. 550: II. Andante",
+   "clave": "cementerio",
+   "titulo": "Ossuary 1 - A Beginning",
    "fuentes": [
     {
-     "url": "https://commons.wikimedia.org/wiki/File:Wolfgang_Amadeus_Mozart_-_Symphony_40_g-moll_-_2._Andante.ogg",
-     "licencia": "EEF OAL-1",
-     "interpretes": ""
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%201%20-%20A%20Beginning.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "catacumbas",
+   "titulo": "Katabasis I",
+   "fuentes": [
+    {
+     "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_I.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Scott Buckley (scottbuckley.com.au)"
+    }
+   ]
+  },
+  {
+   "clave": "osario-1794",
+   "titulo": "Penumbra",
+   "fuentes": [
+    {
+     "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/07/Penumbra.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Scott Buckley (scottbuckley.com.au)"
+    }
+   ]
+  },
+  {
+   "clave": "gules",
+   "titulo": "Gathering Darkness",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gathering%20Darkness.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "poissy",
+   "titulo": "Ossuary 6 - Air",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ossuary%206%20-%20Air.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "mansion",
+   "titulo": "This House",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/This%20House.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "danza-muerte",
+   "titulo": "Classic Horror 3",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Classic%20Horror%203.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "sotano",
+   "titulo": "Halls of the Undead",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Halls%20of%20the%20Undead.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "bosque",
+   "titulo": "Katabasis II",
+   "fuentes": [
+    {
+     "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/09/Katabasis_II.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Scott Buckley (scottbuckley.com.au)"
+    }
+   ]
+  },
+  {
+   "clave": "taberna",
+   "titulo": "Folk Round",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Folk%20Round.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "el-comite",
+   "titulo": "Darkest Child",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "feydeau",
+   "titulo": "Sad Trio",
+   "fuentes": [
+    {
+     "url": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sad%20Trio.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Kevin MacLeod (incompetech.com)"
+    }
+   ]
+  },
+  {
+   "clave": "azathoth",
+   "titulo": "Eyes in the Void",
+   "fuentes": [
+    {
+     "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2025/06/EyesInTheVoid.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Scott Buckley (scottbuckley.com.au)"
+    }
+   ]
+  },
+  {
+   "clave": "motivo-investigacion",
+   "titulo": "Unraveling",
+   "fuentes": [
+    {
+     "url": "https://www.scottbuckley.com.au/library/wp-content/uploads/2026/05/Unraveling.mp3",
+     "licencia": "CC-BY 4.0",
+     "interpretes": "Scott Buckley (scottbuckley.com.au)"
     }
    ]
   },
