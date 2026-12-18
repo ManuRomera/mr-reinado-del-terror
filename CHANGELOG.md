@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.4.1 — 18 de diciembre de 2026
+
+- **Ánimos animados de verdad, empezando por Thierry Renault:** sus ánimos de combate y asustado son ahora vídeos generados con IA a partir de su figura (respira, tiembla, corrige la puntería, se le mueve la ropa), sin fondo, a su mismo tamaño y con los pies en el mismo sitio. El resto de ánimos irá llegando poco a poco.
+- Se retiran las animaciones de la 1.4.0, que deformaban la imagen fija: todas las demás variantes vuelven a ser imágenes fijas. Los mundos con la 1.4.0 se corrigen solos al cargar (variantes de los actores y tokens ya puestos); lo que haya cambiado el máster no se toca.
+
 ## 1.4.0 — 18 de diciembre de 2026
 
 - **Variantes de ánimo animadas:** las 54 figuras de ánimo pasan a vídeo WebM con transparencia, un bucle corto que cuenta lo que hace cada una: asustado tiembla, combate cambia el peso de pierna, investigación respira despacio y se inclina, herido jadea y se vence, alegre rebota. Los pies y la marca no se mueven y la figura conserva su tamaño.

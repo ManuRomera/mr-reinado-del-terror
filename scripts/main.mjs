@@ -16,13 +16,24 @@ async function animosActores() {
     if (!f) continue;
     const c = {};
     if (f.moods && !Object.keys(d.moods ?? {}).length) c["flags.mr-direccion.moods"] = f.moods;
-    // 1.4: la variante fija que puso el módulo pasa a la animada; las que cambió el máster no se tocan
+    // la variante que puso el módulo sigue al formato de esta versión (fija .webp o animada .webm); las que cambió el máster no se tocan
     else for (const [m, src] of Object.entries(f.moods ?? {}))
-      if (src.endsWith(".webm") && d.moods?.[m] === src.replace(/\.webm$/, ".webp")) c[`flags.mr-direccion.moods.${m}`] = src;
+      if (d.moods?.[m] !== src && d.moods?.[m]?.replace(/\.web[mp]$/, "") === src.replace(/\.web[mp]$/, "")) c[`flags.mr-direccion.moods.${m}`] = src;
     if (f.stature && d.stature === undefined) c["flags.mr-direccion.stature"] = f.stature;
     if (Object.keys(c).length) cambios.push({ _id: a.id, ...c });
   }
   if (cambios.length) await Actor.updateDocuments(cambios);
+  // tokens ya puestos con una variante que cambió de formato (p. ej. los vídeos de la 1.4.0, retirados)
+  const validos = new Set(Object.values(mapa).flatMap((f) => Object.values(f.moods ?? {})));
+  const pre = `modules/${ID}/assets/actores/animos/`;
+  for (const s of game.scenes) {
+    const t = [];
+    for (const k of s.tokens) {
+      const src = k.texture.src, otro = /\.webm$/.test(src) ? src.replace(/\.webm$/, ".webp") : src?.replace(/\.webp$/, ".webm");
+      if (src?.startsWith(pre) && !validos.has(src) && validos.has(otro)) t.push({ _id: k.id, "texture.src": otro });
+    }
+    if (t.length) await s.updateEmbeddedDocuments("Token", t);
+  }
 }
 
 /** Primeros planos: una baldosa por objeto delantero (mesas, barras, sillas…) a la altura de su base; las fichas toman la de sus pies

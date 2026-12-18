@@ -39,7 +39,7 @@ sistema **CoC7** y con **MR- Dirección**.
 - **Primeros planos con profundidad**: mesas, carros, estatuas y muebles del frente de 23 escenas van recortados por encima de las fichas,
   así que quien pasa por detrás queda tapado y quien está delante, encima.
 - **Variantes de ánimo** para MR- Dirección (0.17 o posterior): los seis investigadores con sus cinco ánimos (asustado, combate,
-  investigación, herido, alegre) y 15 PNJ y monstruos con los que pide la aventura, 54 figuras idénticas a la original y cuadradas con ella, animadas en bucle (WebM): el asustado tiembla, el que pelea cambia el peso de pierna, el herido jadea.
+  investigación, herido, alegre) y 15 PNJ y monstruos con los que pide la aventura, 54 figuras idénticas a la original y cuadradas con ella, y, poco a poco, animadas con vídeo generado (de momento, Thierry Renault en combate y asustado).
   La Bastilla y el salón de baile ponen a todos en combate al mostrarlas.
 - **Importación automática** en un mundo vacío y portada del mundo.
 
