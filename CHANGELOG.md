@@ -9,6 +9,8 @@
   Palais-Royal y el Tribunal Revolucionario. Cada una trae su música, sus efectos y figuras en MR- Dirección y su botón de lectura.
 - La numeración de las escenas sigue el orden de la aventura: cada escena nueva va junto al lugar al que pertenece.
 - Los mundos ya importados reciben las escenas nuevas solos al cargar y renumeran las del módulo; no se toca nada más.
+- **Más figuras animadas con vídeo generado:** Thierry Renault alegre (ya tiene los cinco ánimos), Babin alegre, asustado y en combate y
+  Beaumains asustado. Los mundos que ya usaban la variante fija del módulo pasan solos a la animada.
 
 ## 1.5.0 — 18 de diciembre de 2026
 
