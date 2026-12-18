@@ -31,7 +31,7 @@ sistema **CoC7** y con **MR- Dirección**.
   Antonieta, Robespierre…) y **los monstruos** (el conde Fenalik, Guillaume el gul, los guillotinados, el cazador espectral…).
 - ***El vacío supremo*** como tomo de CoC7 y los objetos clave: los polvos de Rigault, el pañuelo bordado, el libro de cuentas, el violín de Zann.
 - **Las 8 ayudas de juego** y **los 11 planos del libro** como imágenes, enlazadas desde el texto; los planos también como escenas.
-- **28 escenas ilustradas** (lugares vacíos, para poner encima figuras de cuerpo entero) y **figuras propias** de cada personaje, con retrato y
+- **40 escenas ilustradas** (cada espacio que describe el libro, en lugares vacíos, para poner encima figuras de cuerpo entero) y **figuras propias** de cada personaje, con retrato y
   ficha redonda.
 - **Banda sonora elegida escena a escena** por lo que se narra en ella: Mozart, contemporáneo de la aventura, en las escenas de época
   (la Sinfonía n.º 40, el cuarteto K. 421, el Adagio de «Disonancias» para Zann, la obertura de *Don Giovanni* para el conde, el Réquiem

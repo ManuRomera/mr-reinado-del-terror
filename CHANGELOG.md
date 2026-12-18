@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.6.0 — 18 de diciembre de 2026
+
+- **12 escenas nuevas, con el mismo estilo de ilustración**, para los espacios del libro que no tenían imagen: la calle de la Harpe con la
+  imprenta por fuera (la puerta reventada y el pañuelo con las iniciales M.A.), la mansión del conde por partes (los terrenos con la rosaleda
+  y la fuente, el vestíbulo del Santo Padre Desollado, el salón, los dormitorios de invitados con la cama-góndola y el pasillo del rastro de
+  sangre), el Juramento del Juego de Pelota en Versalles, la fachada de la casa de Rigault y su estudio, la calle Feydeau, las galerías del
+  Palais-Royal y el Tribunal Revolucionario. Cada una trae su música, sus efectos y figuras en MR- Dirección y su botón de lectura.
+- La numeración de las escenas sigue el orden de la aventura: cada escena nueva va junto al lugar al que pertenece.
+- Los mundos ya importados reciben las escenas nuevas solos al cargar y renumeran las del módulo; no se toca nada más.
+
 ## 1.5.0 — 18 de diciembre de 2026
 
 - **Música nueva, escena a escena:** cada escena suena ahora con lo que en ella se narra. Mozart se queda donde la escena es de época

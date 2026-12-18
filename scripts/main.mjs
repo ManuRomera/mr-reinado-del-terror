@@ -85,6 +85,26 @@ async function musicaNueva() {
   }
 }
 
+/** Escenas de la 1.6.0 en mundos importados antes: crea las que faltan y renombra las del módulo para que la numeración
+ *  «NN · …» siga el orden de la aventura. No toca escenas que no sean del módulo. */
+async function escenasNuevas() {
+  const delModulo = (slug) => game.scenes.find((s) => s.flags?.[ID]?.slug === slug);
+  if (delModulo("e39")) return;
+  const [adv] = await game.packs.get(PACK).getDocuments();
+  const crear = [], cambiar = [];
+  for (const s of adv.scenes) {
+    const slug = s.flags?.[ID]?.slug, ya = slug && delModulo(slug);
+    if (!slug) continue;
+    if (!ya) {
+      const datos = s.toObject?.() ?? foundry.utils.deepClone(s);
+      if (datos.folder && !game.folders.has(datos.folder)) datos.folder = null;
+      crear.push(datos);
+    } else if (ya.name !== s.name) cambiar.push({ _id: ya.id, name: s.name, navName: s.navName, navOrder: s.navOrder });
+  }
+  if (cambiar.length) await Scene.updateDocuments(cambiar);
+  if (crear.length) await Scene.createDocuments(crear, { keepId: true });
+}
+
 Hooks.once("init", () => {
   registrarPrimerPlano();
   game.settings.register(ID, "piel", {
@@ -159,6 +179,7 @@ Hooks.once("ready", async () => {
   if (dir?.active && dir.api) await registrarDireccion(dir.api);
   game.modules.get(ID).api = { importar: () => importar({ preguntar: !mundoVacio() }) };
   if (!game.user.isGM) return;
-  if (importada()) { await primerosPlanos(); await animosActores(); await musicaNueva().catch((e) => console.warn(`${ID} | listas de música:`, e)); return ponerPortada(); }
+  if (importada()) { await primerosPlanos(); await animosActores(); await musicaNueva().catch((e) => console.warn(`${ID} | listas de música:`, e));
+    await escenasNuevas().catch((e) => console.warn(`${ID} | escenas nuevas:`, e)); return ponerPortada(); }
   await importar({ preguntar: !mundoVacio() });
 });

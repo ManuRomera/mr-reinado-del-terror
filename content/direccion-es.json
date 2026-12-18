@@ -853,7 +853,7 @@
      "e06"
     ]
    },
-   "order": 6,
+   "order": 7,
    "name": "La imprenta de Raymond",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.rpEtE1TLCEEh260v"
@@ -950,7 +950,7 @@
      "e07"
     ]
    },
-   "order": 7,
+   "order": 8,
    "name": "Versalles: la galería de los Espejos",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.5Q1io3PDEUVTDC1w"
@@ -1064,7 +1064,7 @@
      "e08"
     ]
    },
-   "order": 8,
+   "order": 9,
    "name": "Versalles: los jardines",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.ALYmZxQEktndfxug"
@@ -1162,7 +1162,7 @@
      "e09"
     ]
    },
-   "order": 9,
+   "order": 10,
    "name": "Poissy",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.Odne6eof36OzjIeD"
@@ -1252,7 +1252,7 @@
      "e10"
     ]
    },
-   "order": 10,
+   "order": 11,
    "name": "La mansión del conde Fenalik",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.vVwlQRvtNbmiSjSq"
@@ -1366,7 +1366,7 @@
      "e11"
     ]
    },
-   "order": 11,
+   "order": 14,
    "name": "La velada de los horrores: el comedor",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.bCL82ibu20U0PV7C"
@@ -1487,7 +1487,7 @@
      "e12"
     ]
    },
-   "order": 12,
+   "order": 18,
    "name": "La danza de la muerte: el salón de baile",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.sTVFqupLDb5BSofu"
@@ -1600,7 +1600,7 @@
      "e13"
     ]
    },
-   "order": 13,
+   "order": 19,
    "name": "El sótano de Fenalik",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.sTVFqupLDb5BSofu"
@@ -1703,7 +1703,7 @@
      "e14"
     ]
    },
-   "order": 14,
+   "order": 20,
    "name": "El bosque de Saint-Germain",
    "reading": {
     "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.sTVFqupLDb5BSofu"
@@ -1821,7 +1821,7 @@
      "e15"
     ]
    },
-   "order": 15,
+   "order": 22,
    "name": "La toma de la Bastilla",
    "reading": {
     "uuid": "JournalEntry.oiuphoFnkYAmPxTK.JournalEntryPage.UWxP4FLXlZID4NNm"
@@ -1952,7 +1952,7 @@
      "e16"
     ]
    },
-   "order": 16,
+   "order": 23,
    "name": "Una taberna de los sansculottes",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.s8bSb2M4LSpr1Hdg"
@@ -2068,7 +2068,7 @@
      "e17"
     ]
    },
-   "order": 17,
+   "order": 24,
    "name": "Las catacumbas en 1794: el corredor de los cráneos",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.CwdZ7REJqCxrFqi4"
@@ -2171,7 +2171,7 @@
      "e18"
     ]
    },
-   "order": 18,
+   "order": 25,
    "name": "El banquete de los gules",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.0AT6zbkEZvyWE5bN"
@@ -2280,7 +2280,7 @@
      "e19"
     ]
    },
-   "order": 19,
+   "order": 26,
    "name": "El Comité de Salvación Pública",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.BH737Z9YgIbu0ErZ"
@@ -2372,7 +2372,7 @@
      "e20"
     ]
    },
-   "order": 20,
+   "order": 27,
    "name": "La prisión",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.BH737Z9YgIbu0ErZ"
@@ -2494,7 +2494,7 @@
      "e21"
     ]
    },
-   "order": 21,
+   "order": 29,
    "name": "Las habitaciones del ciudadano Rigault",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.mqUmSKgTR8ivfJmF"
@@ -2604,7 +2604,7 @@
      "e22"
     ]
    },
-   "order": 22,
+   "order": 33,
    "name": "El ático de Zann",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.Vipw4130qFuR1CaJ"
@@ -2702,7 +2702,7 @@
      "e23"
     ]
    },
-   "order": 23,
+   "order": 34,
    "name": "El teatro Feydeau",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.9kWoTImW1oCJSugZ"
@@ -2800,7 +2800,7 @@
      "e24"
     ]
    },
-   "order": 24,
+   "order": 35,
    "name": "La carreta de los condenados",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.eGwKkfUBsHhQz3vO"
@@ -2903,7 +2903,7 @@
      "e25"
     ]
    },
-   "order": 25,
+   "order": 36,
    "name": "La guillotina",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.eGwKkfUBsHhQz3vO"
@@ -3023,7 +3023,7 @@
      "e26"
     ]
    },
-   "order": 26,
+   "order": 37,
    "name": "El trono de Azathoth",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.aVHWkpN0tXmFMWIS"
@@ -3096,7 +3096,7 @@
      "e27"
     ]
    },
-   "order": 27,
+   "order": 39,
    "name": "Epílogo",
    "reading": {
     "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.imI3t83bzy4ID1Ju"
@@ -3138,6 +3138,932 @@
    "handouts": [],
    "notes": "",
    "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/00-portada.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e28"
+    ]
+   },
+   "order": 6,
+   "name": "La calle de la Harpe: la imprenta por fuera",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.rpEtE1TLCEEh260v"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "motivo-investigacion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Caballos",
+     "icon": "horse-head",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-caballos"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.llUUYYfa5nHYX4wa"
+     },
+     "label": "Madame Bossat"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.43wpyg9MJ3pGrCtj"
+     },
+     "label": "Pueblo llano"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/26-imprenta-exterior.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e29"
+    ]
+   },
+   "order": 12,
+   "name": "La mansión: los terrenos",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.vVwlQRvtNbmiSjSq"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "mansion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Aullido",
+     "icon": "moon",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-aullido"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.oNe0RRmbMolZVDSO"
+     },
+     "label": "Lacayo de Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/27-mansion-jardin.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e30"
+    ]
+   },
+   "order": 13,
+   "name": "La mansión: el vestíbulo del Santo Padre Desollado",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.vVwlQRvtNbmiSjSq"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "mansion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Fuego en la chimenea",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-fuego"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.oNe0RRmbMolZVDSO"
+     },
+     "label": "Lacayo de Fenalik"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.rA9WjISKE12NKbOF"
+     },
+     "label": "Conde Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/28-mansion-vestibulo.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e31"
+    ]
+   },
+   "order": 15,
+   "name": "La mansión: el salón",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.bCL82ibu20U0PV7C"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "fenalik"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Fuego en la chimenea",
+     "icon": "fire",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-fuego"
+      ]
+     }
+    },
+    {
+     "label": "Cristales rotos",
+     "icon": "wine-glass",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-cristal"
+      ]
+     }
+    },
+    {
+     "label": "Violín",
+     "icon": "music",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-violin"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.iFc5xi8n3DxuZ6u2"
+     },
+     "label": "Aristócrata"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.wwwQ7RCGF0azC9oP"
+     },
+     "label": "Céline Bessette"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.rA9WjISKE12NKbOF"
+     },
+     "label": "Conde Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/29-mansion-salon.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e32"
+    ]
+   },
+   "order": 16,
+   "name": "La mansión: los dormitorios de invitados",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.vVwlQRvtNbmiSjSq"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "mansion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.iFc5xi8n3DxuZ6u2"
+     },
+     "label": "Aristócrata"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.oNe0RRmbMolZVDSO"
+     },
+     "label": "Lacayo de Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/30-mansion-dormitorio.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e33"
+    ]
+   },
+   "order": 17,
+   "name": "La mansión: el pasillo de la víctima",
+   "reading": {
+    "uuid": "JournalEntry.LBxfA1PjXJsaFBvv.JournalEntryPage.bCL82ibu20U0PV7C"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "sotano"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.oNe0RRmbMolZVDSO"
+     },
+     "label": "Lacayo de Fenalik"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/31-mansion-pasillo.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e34"
+    ]
+   },
+   "order": 21,
+   "name": "Versalles: el Juramento del Juego de Pelota",
+   "reading": {
+    "uuid": "JournalEntry.oiuphoFnkYAmPxTK.JournalEntryPage.UWxP4FLXlZID4NNm"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "paris-1789"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Gentío amotinado",
+     "icon": "people-group",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-gentio-motin"
+      ]
+     }
+    },
+    {
+     "label": "Vítores",
+     "icon": "hands-clapping",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-vitores"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.K6erYhhN8cKPvRZ7"
+     },
+     "label": "Revolucionario"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.7p61vfeYfyBOszPL"
+     },
+     "label": "Doctor Lucien Rigault"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.QxNuFs7K4qkMQ5Pd"
+     },
+     "label": "Soldado"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/32-juego-de-pelota.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e35"
+    ]
+   },
+   "order": 28,
+   "name": "La calle Neuve Saint-Augustin: la casa de Rigault",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.mqUmSKgTR8ivfJmF"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "motivo-investigacion"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Carruaje en el empedrado",
+     "icon": "horse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-carruaje"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.dV25qvFpPV46RirE"
+     },
+     "label": "Criado de Rigault"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.EkzcX1Hd4LOH9zyA"
+     },
+     "label": "Ciudadano Lucien Rigault"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/33-rigault-fachada.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e36"
+    ]
+   },
+   "order": 30,
+   "name": "Las habitaciones de Rigault: el estudio",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.mqUmSKgTR8ivfJmF"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "osario-1794"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Latido",
+     "icon": "heart-pulse",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-latido"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.GstTTx0M7DBh6HjG"
+     },
+     "label": "Guillotinado"
+    }
+   ],
+   "handouts": [
+    {
+     "ref": {
+      "uuid": "JournalEntry.GOTSXPztVngzXUeU.JournalEntryPage.EEMUhUlCZovN64ab"
+     },
+     "label": "Ayuda 5 · El vacío supremo"
+    }
+   ],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/34-rigault-estudio.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e37"
+    ]
+   },
+   "order": 31,
+   "name": "Las galerías del Palais-Royal",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.Vipw4130qFuR1CaJ"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "paris-1789"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Lluvia",
+     "icon": "cloud-rain",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-lluvia"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Cristales rotos",
+     "icon": "wine-glass",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-cristal"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.43wpyg9MJ3pGrCtj"
+     },
+     "label": "Pueblo llano"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/36-palais-royal.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e38"
+    ]
+   },
+   "order": 32,
+   "name": "La calle Feydeau",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.Vipw4130qFuR1CaJ"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "feydeau"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Viento",
+     "icon": "wind",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "amb-viento"
+      ]
+     }
+    },
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Llaman a la puerta",
+     "icon": "door-closed",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-golpes-puerta"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.A0uNAX5jQblxCay6"
+     },
+     "label": "Agente de la policía secreta"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/35-calle-feydeau.webp",
+   "stage": {
+    "method": "none"
+   },
+   "mood": null
+  },
+  {
+   "ref": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "e39"
+    ]
+   },
+   "order": 38,
+   "name": "El Tribunal Revolucionario",
+   "reading": {
+    "uuid": "JournalEntry.aTgl4qBXSvRKDj9D.JournalEntryPage.eGwKkfUBsHhQz3vO"
+   },
+   "music": {
+    "flag": [
+     "mr-reinado-del-terror",
+     "slug",
+     "el-comite"
+    ]
+   },
+   "motifs": null,
+   "cues": [
+    {
+     "label": "Pasos en la piedra",
+     "icon": "shoe-prints",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-pasos"
+      ]
+     }
+    },
+    {
+     "label": "Puerta pesada",
+     "icon": "door-open",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-puerta"
+      ]
+     }
+    },
+    {
+     "label": "Redoble de tambor",
+     "icon": "drum",
+     "sound": {
+      "flag": [
+       "mr-reinado-del-terror",
+       "slug",
+       "sfx-tambores"
+      ]
+     }
+    }
+   ],
+   "ambient": null,
+   "figures": [
+    {
+     "ref": {
+      "uuid": "Actor.879c70UWJey67o1Y"
+     },
+     "label": "Maximilien Robespierre"
+    },
+    {
+     "ref": {
+      "uuid": "Actor.A0uNAX5jQblxCay6"
+     },
+     "label": "Agente de la policía secreta"
+    }
+   ],
+   "handouts": [],
+   "notes": "",
+   "thumb": "modules/mr-reinado-del-terror/assets/escenas/thumbs/37-tribunal.webp",
    "stage": {
     "method": "none"
    },

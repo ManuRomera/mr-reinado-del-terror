@@ -526,7 +526,41 @@ ESC = [
      ["rigault-1794", "robespierre", "zann"], [], "La guillotina"),
     ("24-trono-azathoth", "El trono de Azathoth", P2, "azathoth", ["sfx-violin", "sfx-latido", "amb-viento"], ["cazador"], [], "La Música del Más Allá"),
     ("00-portada", "Epílogo", P2, "epilogo", ["amb-campanas", "amb-lluvia"], [], [], "Conclusión"),
+    # 1.6.0: los demás espacios del libro. Van al final para no mover las claves e00…e27 de los mundos ya creados; ORDEN las coloca.
+    ("26-imprenta-exterior", "La calle de la Harpe: la imprenta por fuera", P1, "motivo-investigacion", ["amb-viento", "sfx-caballos", "sfx-pasos"],
+     ["bossat", "pueblo-llano"], [], "Asesinato en la imprenta"),
+    ("27-mansion-jardin", "La mansión: los terrenos", P1, "mansion", ["amb-viento", "sfx-aullido", "sfx-pasos"], ["lacayo"], [], "La mansión"),
+    ("28-mansion-vestibulo", "La mansión: el vestíbulo del Santo Padre Desollado", P1, "mansion", ["amb-fuego", "sfx-puerta", "sfx-latido"],
+     ["lacayo", "fenalik"], [], "La mansión"),
+    ("29-mansion-salon", "La mansión: el salón", P1, "fenalik", ["amb-fuego", "sfx-cristal", "sfx-violin"], ["aristocrata", "celine", "fenalik"], [],
+     "La velada de los horrores"),
+    ("30-mansion-dormitorio", "La mansión: los dormitorios de invitados", P1, "mansion", ["sfx-pasos", "sfx-puerta"], ["aristocrata", "lacayo"], [],
+     "La mansión"),
+    ("31-mansion-pasillo", "La mansión: el pasillo de la víctima", P1, "sotano", ["sfx-latido", "sfx-pasos", "sfx-puerta"], ["lacayo"], [],
+     "La velada de los horrores"),
+    ("32-juego-de-pelota", "Versalles: el Juramento del Juego de Pelota", INT, "paris-1789", ["amb-gentio-motin", "sfx-vitores", "sfx-puerta"],
+     ["revolucionario", "rigault", "soldado"], [], "La Revolución"),
+    ("33-rigault-fachada", "La calle Neuve Saint-Augustin: la casa de Rigault", P2, "motivo-investigacion", ["amb-carruaje", "sfx-pasos", "sfx-golpes-puerta"],
+     ["criado", "rigault-1794"], [], "Tras la pista de Rigault"),
+    ("34-rigault-estudio", "Las habitaciones de Rigault: el estudio", P2, "osario-1794", ["sfx-latido", "sfx-puerta", "sfx-pasos"], ["guillotinado"], [5],
+     "Tras la pista de Rigault"),
+    ("36-palais-royal", "Las galerías del Palais-Royal", P2, "paris-1789", ["amb-lluvia", "sfx-pasos", "sfx-cristal"], ["pueblo-llano"], [],
+     "En busca de Dietrich Zann"),
+    ("35-calle-feydeau", "La calle Feydeau", P2, "feydeau", ["amb-viento", "sfx-pasos", "sfx-golpes-puerta"], ["policia-secreta"], [],
+     "En busca de Dietrich Zann"),
+    ("37-tribunal", "El Tribunal Revolucionario", P2, "el-comite", ["sfx-pasos", "sfx-puerta", "sfx-tambores"], ["robespierre", "policia-secreta"], [],
+     "La guillotina"),
 ]
+# Orden de presentación (nombre «NN · …», navegación y barra de Dirección): cada escena nueva detrás de su lugar.
+DETRAS = {"26-imprenta-exterior": "04-calle-panaderia", "27-mansion-jardin": "09-mansion-exterior", "28-mansion-vestibulo": "27-mansion-jardin",
+          "29-mansion-salon": "10-comedor-fenalik", "30-mansion-dormitorio": "29-mansion-salon", "31-mansion-pasillo": "30-mansion-dormitorio",
+          "32-juego-de-pelota": "13-bosque-saint-germain", "33-rigault-fachada": "23-prision", "34-rigault-estudio": "18-consulta-rigault",
+          "36-palais-royal": "34-rigault-estudio", "35-calle-feydeau": "36-palais-royal", "37-tribunal": "24-trono-azathoth"}
+ORDEN = [i for i, e in enumerate(ESC) if e[0] not in DETRAS]
+for _i, _e in enumerate(ESC):
+    if _e[0] in DETRAS:
+        ORDEN.insert(ORDEN.index(next(j for j, x in enumerate(ESC) if x[0] == DETRAS[_e[0]])) + 1, _i)
+POS = {i: n for n, i in enumerate(ORDEN)}
 
 
 PRIMER = json.load(open(R / "content" / "primer-plano.json")) if (R / "content" / "primer-plano.json").exists() else {}
@@ -566,7 +600,7 @@ def escena(i, slug, img, ruta, nombre, carpeta, nav):
 def escenas():
     (R / "assets" / "marca").mkdir(exist_ok=True)
     shutil.copy("/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca/mr-marca.webm", R / "assets" / "marca" / "mr-marca.webm")
-    out = [escena(i, f"e{i:02d}", img, f"escenas/{img}.webp", f"{i:02d} · {nombre}", carpeta, i < 2) for i, (img, nombre, carpeta, *_r) in enumerate(ESC)]
+    out = [escena(POS[i], f"e{i:02d}", img, f"escenas/{img}.webp", f"{POS[i]:02d} · {nombre}", carpeta, POS[i] < 2) for i, (img, nombre, carpeta, *_r) in enumerate(ESC)]
     out += [escena(100 + i, f"plano-{k}", k, f"mapas/{k}.webp", f"Plano · {t}", "Planos del Guardián", False) for i, (k, (t, *_r)) in enumerate(MAPAS.items())]
     return out
 
@@ -640,7 +674,7 @@ def direccion():
     for i, (img, nombre, _c, mus, cues, figs, ays, lectura) in enumerate(ESC):
         clave = lectura if lectura in PAGINAS else TITULOS.get(lectura)
         pack["scenes"].append({
-            "ref": {"flag": [MOD, "slug", f"e{i:02d}"]}, "order": i, "name": nombre,
+            "ref": {"flag": [MOD, "slug", f"e{i:02d}"]}, "order": POS[i], "name": nombre,
             "reading": {"uuid": PAGINAS[clave]} if clave else None,
             "music": ref(mus), "motifs": None, "cues": [cue(c) for c in cues], "ambient": None,
             "figures": [{"ref": {"uuid": f"Actor.{ACTOR_ID[f]}"}, "label": nombres[f].split(" (")[0]} for f in figs],

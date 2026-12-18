@@ -1,43 +1,30 @@
 {
+ "pressi": {
+  "moods": {
+   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-asustado.webp",
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-combate.webp",
+   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-investigacion.webp",
+   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-herido.webp",
+   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-alegre.webp"
+  }
+ },
+ "melodie": {
+  "moods": {
+   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/melodie-asustado.webp"
+  }
+ },
  "benoit": {
   "moods": {
    "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/benoit-asustado.webp"
   }
  },
- "hugel": {
+ "renault": {
   "moods": {
-   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-asustado.webp",
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-combate.webp",
-   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-investigacion.webp",
-   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-herido.webp",
-   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-alegre.webp"
-  }
- },
- "policia-secreta": {
-  "moods": {
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/policia-secreta-combate.webp"
-  }
- },
- "revolucionario": {
-  "moods": {
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/revolucionario-combate.webp"
-  }
- },
- "cazador": {
-  "stature": 1.15
- },
- "soldado": {
-  "moods": {
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/soldado-combate.webp"
-  }
- },
- "babin": {
-  "moods": {
-   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/babin-asustado.webp",
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/babin-combate.webp",
-   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/babin-investigacion.webp",
-   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/babin-herido.webp",
-   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/babin-alegre.webp"
+   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/renault-asustado.webm",
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/renault-combate.webm",
+   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/renault-investigacion.webm",
+   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/renault-herido.webm",
+   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/renault-alegre.webp"
   }
  },
  "beaumains": {
@@ -49,14 +36,23 @@
    "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/beaumains-alegre.webp"
   }
  },
- "robespierre": {
+ "soldado": {
   "moods": {
-   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/robespierre-alegre.webp"
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/soldado-combate.webp"
   }
  },
- "melodie": {
+ "revolucionario": {
   "moods": {
-   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/melodie-asustado.webp"
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/revolucionario-combate.webp"
+  }
+ },
+ "babin": {
+  "moods": {
+   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/babin-asustado.webp",
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/babin-combate.webp",
+   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/babin-investigacion.webp",
+   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/babin-herido.webp",
+   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/babin-alegre.webp"
   }
  },
  "malon": {
@@ -64,6 +60,15 @@
    "combate": "modules/mr-reinado-del-terror/assets/actores/animos/malon-combate.webp",
    "herido": "modules/mr-reinado-del-terror/assets/actores/animos/malon-herido.webp"
   }
+ },
+ "celine": {
+  "moods": {
+   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/celine-asustado.webp",
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/celine-combate.webp"
+  }
+ },
+ "cazador": {
+  "stature": 1.15
  },
  "dupois": {
   "moods": {
@@ -91,13 +96,18 @@
    "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/rigault-1794-investigacion.webp"
   }
  },
- "pressi": {
+ "hugel": {
   "moods": {
-   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-asustado.webp",
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-combate.webp",
-   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-investigacion.webp",
-   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-herido.webp",
-   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/pressi-alegre.webp"
+   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-asustado.webp",
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-combate.webp",
+   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-investigacion.webp",
+   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-herido.webp",
+   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/hugel-alegre.webp"
+  }
+ },
+ "robespierre": {
+  "moods": {
+   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/robespierre-alegre.webp"
   }
  },
  "guillaume": {
@@ -105,19 +115,10 @@
    "combate": "modules/mr-reinado-del-terror/assets/actores/animos/guillaume-combate.webp"
   }
  },
- "fenalik": {
+ "heron": {
   "moods": {
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/fenalik-combate.webp",
-   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/fenalik-herido.webp"
-  }
- },
- "renault": {
-  "moods": {
-   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/renault-asustado.webm",
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/renault-combate.webm",
-   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/renault-investigacion.webm",
-   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/renault-herido.webm",
-   "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/renault-alegre.webp"
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/heron-combate.webp",
+   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/heron-investigacion.webp"
   }
  },
  "hieronymus": {
@@ -127,10 +128,9 @@
    "alegre": "modules/mr-reinado-del-terror/assets/actores/animos/hieronymus-alegre.webp"
   }
  },
- "heron": {
+ "policia-secreta": {
   "moods": {
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/heron-combate.webp",
-   "investigacion": "modules/mr-reinado-del-terror/assets/actores/animos/heron-investigacion.webp"
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/policia-secreta-combate.webp"
   }
  },
  "rigault": {
@@ -139,10 +139,10 @@
    "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/rigault-asustado.webp"
   }
  },
- "celine": {
+ "fenalik": {
   "moods": {
-   "asustado": "modules/mr-reinado-del-terror/assets/actores/animos/celine-asustado.webp",
-   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/celine-combate.webp"
+   "combate": "modules/mr-reinado-del-terror/assets/actores/animos/fenalik-combate.webp",
+   "herido": "modules/mr-reinado-del-terror/assets/actores/animos/fenalik-herido.webp"
   }
  }
 }
