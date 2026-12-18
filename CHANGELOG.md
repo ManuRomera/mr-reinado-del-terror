@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.4.2 — 18 de diciembre de 2026
+
+- **Más ánimos animados de Thierry Renault:** investigación (repasa el papel que tiene en las manos, frunce el ceño, lo acerca) y herido (se sujeta el costado, jadea y se tambalea), generados con IA como los de combate y asustado. Los mundos ya creados toman los vídeos solos al cargar; lo que haya cambiado el máster no se toca.
+- Con MR- Dirección 0.17.4 el máster y los jugadores pueden pausar un vídeo de token desde su menú y dejarlo como imagen fija.
+
 ## 1.4.1 — 18 de diciembre de 2026
 
 - **Ánimos animados de verdad, empezando por Thierry Renault:** sus ánimos de combate y asustado son ahora vídeos generados con IA a partir de su figura (respira, tiembla, corrige la puntería, se le mueve la ropa), sin fondo, a su mismo tamaño y con los pies en el mismo sitio. El resto de ánimos irá llegando poco a poco.
