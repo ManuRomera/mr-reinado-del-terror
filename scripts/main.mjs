@@ -16,6 +16,9 @@ async function animosActores() {
     if (!f) continue;
     const c = {};
     if (f.moods && !Object.keys(d.moods ?? {}).length) c["flags.mr-direccion.moods"] = f.moods;
+    // 1.4: la variante fija que puso el módulo pasa a la animada; las que cambió el máster no se tocan
+    else for (const [m, src] of Object.entries(f.moods ?? {}))
+      if (src.endsWith(".webm") && d.moods?.[m] === src.replace(/\.webm$/, ".webp")) c[`flags.mr-direccion.moods.${m}`] = src;
     if (f.stature && d.stature === undefined) c["flags.mr-direccion.stature"] = f.stature;
     if (Object.keys(c).length) cambios.push({ _id: a.id, ...c });
   }

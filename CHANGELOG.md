@@ -1,5 +1,11 @@
 # Cambios
 
+## 1.4.0 — 18 de diciembre de 2026
+
+- **Variantes de ánimo animadas:** las 54 figuras de ánimo pasan a vídeo WebM con transparencia, un bucle corto que cuenta lo que hace cada una: asustado tiembla, combate cambia el peso de pierna, investigación respira despacio y se inclina, herido jadea y se vence, alegre rebota. Los pies y la marca no se mueven y la figura conserva su tamaño.
+- Los mundos con la 1.3 cambian solos la variante fija por la animada; las que haya cambiado el máster se respetan.
+- Pide MR- Dirección 0.17.3, que mide los vídeos para darles el mismo tamaño que a la imagen fija.
+
 ## 1.3.0 — 17 de diciembre de 2026
 
 - **Variantes de ánimo para MR- Dirección** (0.17.0 o posterior): 54 figuras nuevas, el mismo personaje con otra postura y gesto, a la

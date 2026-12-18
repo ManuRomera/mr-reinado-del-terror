@@ -432,7 +432,13 @@ ESTATURA = {"hieronymus": 0.55, "cazador": 1.15}
 
 def animos(figura):
     """Variantes de ánimo (tools/animos.py) que ya existen en assets: {ánimo: ruta} para la bandera mr-direccion.moods."""
-    return {m: A(ruta_animo(figura, m)) for m in VARIANTES.get(figura, {}) if (R / "assets" / ruta_animo(figura, m)).exists()}
+    out = {}
+    for m in VARIANTES.get(figura, {}):
+        r = ruta_animo(figura, m)
+        v = r[:-5] + ".webm"  # animada (tools/animar.py) si la hay; la webp queda para mundos que ya la usan
+        if (R / "assets" / v).exists(): out[m] = A(v)
+        elif (R / "assets" / r).exists(): out[m] = A(r)
+    return out
 
 
 def dir_flags(figura):
