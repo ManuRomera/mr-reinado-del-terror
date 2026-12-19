@@ -16,30 +16,31 @@ RAW = R / "art_src" / "raw"
 sys.path.insert(0, str(R / "tools")); sys.path.insert(0, "/Volumes/Datos_Dock/FoundryVTT/Trabajo LOGO/marca")
 from arte import FIGURAS, ESTILO, sin_fondo, recorta_alfa, guarda  # noqa: E402
 
-# Ánimos de MR- Dirección: asustado, combate, investigacion, herido, alegre. Solo los que pide el personaje en la aventura.
+# Ánimos de MR- Dirección: asustado, combate, investigacion, herido, alegre. «Combate» = en guardia, preparado; nunca atacando ni
+# disparando, y sin humo, fogonazos ni partículas (salen mal en los vídeos de ida y vuelta). Solo los que pide el personaje en la aventura.
 TODOS = {"asustado": "terrified: recoiling and hunched, one hand raised before the face, eyes wide open with horror",
-         "combate": "in a fighting stance, feet apart, weapon ready and aimed forward, grim and determined",
+         "combate": "on guard and ready for a fight, feet apart, weapon held ready but not used, alert, grim and determined",
          "investigacion": "absorbed in examining a clue: bent slightly forward studying a paper or object held in the hands, frowning in concentration",
          "herido": "wounded: limping, one hand pressed to a bleeding side, torn and bloodied clothes, face twisted in pain, still standing",
          "alegre": "relieved and joyful: a broad smile, one arm raised in triumph"}
 PJ = {k: dict(TODOS) for k in ("renault", "beaumains", "dupois", "pressi", "babin", "hugel")}
 VARIANTES = {**PJ,
-    "malon": {"combate": "drawing his sabre and levelling his flintlock pistol, commanding", "herido": "a prisoner in 1794: bruised face, torn uniform, hands bound in front, still proud"},
+    "malon": {"combate": "sabre drawn and flintlock pistol held ready, on guard, commanding", "herido": "a prisoner in 1794: bruised face, torn uniform, hands bound in front, still proud"},
     "rigault": {"investigacion": "examining a skull in his hands with clinical curiosity", "asustado": "terrified, stepping back, clutching his medical bag to his chest"},
     "rigault-1794": {"alegre": "a mad triumphant smile, arms spread wide as if conducting a choir of the dead", "investigacion": "reading an ancient grimoire held open in his hands, fervent"},
     "zann": {"asustado": "maddened with terror, clutching his violin to his chest, staring at something unseen above", "herido": "exhausted and bleeding from the fingers, violin bow broken, haggard"},
     "celine": {"asustado": "frightened, shielding herself with an arm", "combate": "a knife held low and ready, fierce and protective"},
     "hieronymus": {"asustado": "a frightened child hugging his wooden toy horse, tearful", "alegre": "a happy child laughing, holding up his wooden toy horse"},
-    "fenalik": {"combate": "baring long vampire fangs, clawed hands outstretched to seize his prey, eyes glowing red", "herido": "wounded vampire, a wooden stake in his chest, snarling, dark blood, smoke rising from his body"},
-    "heron": {"combate": "aiming a flintlock pistol forward, cold and paranoid", "investigacion": "reading a denunciation letter with narrowed suspicious eyes"},
+    "fenalik": {"combate": "baring long vampire fangs, clawed hands outstretched to seize his prey, eyes glowing red", "herido": "wounded vampire, a wooden stake in his chest, snarling, dark blood"},
+    "heron": {"combate": "on guard with a flintlock pistol held ready, cold and paranoid", "investigacion": "reading a denunciation letter with narrowed suspicious eyes"},
     "robespierre": {"alegre": "a thin satisfied smile, one hand raised as if addressing a cheering crowd"},
     "melodie": {"asustado": "terrified, hands at her throat, pale as death"},
     "benoit": {"asustado": "terrified, stepping back with both hands raised"},
     "soldado": {"combate": "musket with bayonet levelled forward, ready to charge"},
     "revolucionario": {"combate": "brandishing his pike forward, shouting"},
-    "policia-secreta": {"combate": "cudgel raised to strike, menacing"},
+    "policia-secreta": {"combate": "on guard, cudgel held ready, menacing"},
     "guillaume": {"combate": "crouched to pounce, claws spread and jaws open, snarling"},
-    "protovampiro": {"combate": "lunging with clawed hands and open fanged maw"},
+    "protovampiro": {"combate": "crouched and ready to pounce, clawed hands raised, open fanged maw"},
 }
 
 

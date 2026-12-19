@@ -112,6 +112,7 @@ Hooks.once("init", () => {
     onChange: (v) => document.body.classList.toggle("mrt-piel-on", v)
   });
   game.settings.register(ID, "importada", { scope: "world", config: false, type: Boolean, default: false });
+  game.settings.register(ID, "portada", { scope: "world", config: false, type: Boolean, default: false });
   // Piel: solo una clase en las ventanas nativas de CoC7; el CSS hace el resto.
   Hooks.on("renderActorSheet", (app, html) => raiz(app.element ?? html)?.classList?.add("mrt-piel"));
   Hooks.on("renderActorSheetV2", (app) => app.element?.classList.add("mrt-piel"));
@@ -148,18 +149,22 @@ async function importar({ preguntar = true } = {}) {
   game.journal.find((j) => j.flags?.[ID]?.clave === "guia")?.sheet.render(true);
 }
 
-/** Portada del mundo: si no tiene fondo ni descripción, pone los del módulo. Nunca pisa lo que haya. */
+/** Portada del mundo: la primera vez que el módulo está activo pone la suya (aunque haya la genérica de CoC), salvo que ya sea
+ *  del módulo; después se respeta lo que elija el máster. La descripción solo si no hay ninguna. */
 async function ponerPortada() {
-  const cambios = {};
-  if (!game.world.background) cambios.background = `modules/${ID}/assets/portada-mundo.webp`;
-  if (!game.world.description?.trim()) cambios.description = t("DescripcionMundo");
-  if (!Object.keys(cambios).length) return;
-  try {
-    await foundry.utils.fetchJsonWithTimeout(foundry.utils.getRoute("setup"), {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ action: "editWorld", id: game.world.id, ...cambios })
-    });
-  } catch (e) { console.warn(`${ID} | portada del mundo:`, e); }
+  const cambios = {}, propia = `modules/${ID}/`, bg = game.world.background ?? "";
+  if (!game.settings.get(ID, "portada") && !bg.startsWith(propia)) cambios.background = `${propia}assets/portada-mundo.webp`;
+  if (!game.world.description?.trim() && game.i18n.has("MRT.DescripcionMundo")) cambios.description = t("DescripcionMundo");
+  if (Object.keys(cambios).length) {
+    try {
+      const r = await foundry.utils.fetchJsonWithTimeout(foundry.utils.getRoute("setup"), {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ action: "editWorld", id: game.world.id, ...cambios })
+      });
+      if (r?.error) throw new Error(r.error);
+    } catch (e) { return console.warn(`${ID} | portada del mundo:`, e); }
+  }
+  if (!game.settings.get(ID, "portada")) await game.settings.set(ID, "portada", true);
 }
 
 // MR- Dirección: el paquete con música, efectos, figuras, ayudas, motivos, relojes e hitos de cada escena.

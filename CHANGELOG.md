@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.7.1 — 19 de diciembre de 2026
+
+- **Portada del mundo:** al activar el módulo, el mundo pasa a mostrar la portada de la aventura en lugar de la genérica de La llamada
+  de Cthulhu (también en mundos que ya lo tenían). Si después el máster elige otra, se respeta.
+- **Figuras sin disparos ni humo:** Babin alegre, asustado y en combate ya no disparan ni echan humo de la pistola, y Fenalik herido
+  ya no humea. En combate las figuras están en guardia, listas para pelear, no atacando.
+
 ## 1.7.0 — 19 de diciembre de 2026
 
 - **Las 54 figuras de ánimo, animadas con vídeo generado:** los seis investigadores en sus cinco ánimos y los 15 PNJ y monstruos
