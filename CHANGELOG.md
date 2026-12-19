@@ -1,5 +1,9 @@
 # Cambios
 
+## 1.7.2 — 19 de diciembre de 2026
+
+- **Primer plano sin cortes:** al mover una ficha o cambiar de ánimo, la elevación de los pies se ajusta cuando acaba la animación, en vez de cortarla. El fundido de *MR- Dirección* (0.18.3) entre ánimos y el desplazamiento de las fichas se ven ahora enteros. Probado en v13 y v14.
+
 ## 1.7.1 — 19 de diciembre de 2026
 
 - **Portada del mundo:** al activar el módulo, el mundo pasa a mostrar la portada de la aventura en lugar de la genérica de La llamada
