@@ -4,6 +4,7 @@
 3) python3 tools/animar.py webm renault asustado ~/Downloads/xxx.mp4
    -> quita el verde, lo cuadra con la variante fija (misma escala, pies y centro), marca en el pie, bucle de ida y vuelta
    -> assets/actores/animos/renault-asustado.webm (VP9 con alfa); el mp4 se guarda en art_src/flow/
+   Vibes se mueve demasiado deprisa: añadir la velocidad al final (0.51 es la buena) y se ralentiza con fotogramas interpolados.
 foundry.py usa la .webm cuando existe y la .webp si no."""
 import shutil, subprocess, sys, tempfile
 from pathlib import Path
@@ -35,10 +36,11 @@ def key(a):
 def caja(im): return im.getchannel("A").point(lambda v: 255 if v > 8 else 0).getbbox()
 
 
-def webm(clave, animo, mp4):
+def webm(clave, animo, mp4, vel=1.0):
     import marca
+    vf = ["-vf", f"setpts=PTS/{vel},minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1"] if vel != 1 else []
     with tempfile.TemporaryDirectory() as d:
-        subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), f"{d}/%03d.png"], check=True)
+        subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), *vf, f"{d}/%03d.png"], check=True)
         fs = [key(np.asarray(Image.open(p).convert("RGB"))) for p in sorted(Path(d).glob("*.png"))]
     base = Image.open(R / "assets" / ruta(clave, animo)); bb, fb = caja(base), caja(fs[0])
     s = (bb[3] - bb[1]) / (fb[3] - fb[1]); dx, dy = round((bb[0] + bb[2]) / 2 - (fb[0] + fb[2]) / 2 * s), round(bb[3] - fb[3] * s)
@@ -51,10 +53,11 @@ def webm(clave, animo, mp4):
         for i, f in enumerate(seq): f.save(f"{d}/{i:03d}.png")
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-framerate", "24", "-i", f"{d}/%03d.png", "-c:v", "libvpx-vp9", "-pix_fmt", "yuva420p",
                         "-crf", "30", "-b:v", "0", "-row-mt", "1", "-an", str(dst)], check=True)
-    FLOW.mkdir(parents=True, exist_ok=True); shutil.copy(mp4, FLOW / f"{clave}-{animo}.mp4")
+    FLOW.mkdir(parents=True, exist_ok=True)
+    if mp4.resolve() != (FLOW / f"{clave}-{animo}.mp4").resolve(): shutil.copy(mp4, FLOW / f"{clave}-{animo}.mp4")
     return dst
 
 
 if __name__ == "__main__":
     orden, clave, animo, *resto = sys.argv[1:]
-    print(ref(clave, animo) if orden == "ref" else webm(clave, animo, Path(resto[0]).expanduser()))
+    print(ref(clave, animo) if orden == "ref" else webm(clave, animo, Path(resto[0]).expanduser(), float(resto[1]) if len(resto) > 1 else 1.0))
