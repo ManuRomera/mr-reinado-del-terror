@@ -1,5 +1,10 @@
 # Cambios
 
+## 1.6.1 — 19 de diciembre de 2026
+
+- Las figuras animadas de Renault alegre, Babin (alegre, asustado, en combate) y Beaumains asustado se movían demasiado deprisa:
+  ahora van más pausadas y fluidas, a la par que las demás.
+
 ## 1.6.0 — 18 de diciembre de 2026
 
 - **12 escenas nuevas, con el mismo estilo de ilustración**, para los espacios del libro que no tenían imagen: la calle de la Harpe con la
