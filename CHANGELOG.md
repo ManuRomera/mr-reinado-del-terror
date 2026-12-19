@@ -1,5 +1,12 @@
 # Cambios
 
+## 1.7.0 — 19 de diciembre de 2026
+
+- **Las 54 figuras de ánimo, animadas con vídeo generado:** los seis investigadores en sus cinco ánimos y los 15 PNJ y monstruos
+  respiran, tiemblan, ríen, aprietan el arma o examinan algo, sin fondo, a su mismo tamaño y con los pies en el mismo sitio.
+  Renault alegre, Babin (alegre, asustado, en combate) y Beaumains asustado se han rehecho con el mismo generador que el resto, así que
+  todos se mueven igual. Los mundos ya creados toman los vídeos solos al cargar; lo que haya cambiado el máster no se toca.
+
 ## 1.6.1 — 19 de diciembre de 2026
 
 - Las figuras animadas de Renault alegre, Babin (alegre, asustado, en combate) y Beaumains asustado se movían demasiado deprisa:
